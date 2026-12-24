@@ -79,7 +79,7 @@
         "list.activeSelectionBackground": "#000080",
         "list.activeSelectionForeground": "#FFFFFF",
         "list.activeSelectionIconForeground": "#FFFFFF",
-        "list.inactiveSelectionBackground": "#969696",
+        "list.inactiveSelectionBackground": "#FFFFFF",
         "list.inactiveSelectionForeground": "#000000",
         "list.hoverBackground": "#A9A9A9",
         "list.hoverForeground": "#000000",
