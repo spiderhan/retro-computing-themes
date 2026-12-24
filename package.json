@@ -17,6 +17,10 @@
         "Themes"
     ],
     "main": "./extension.js",
+    "extensionKind": [
+        "ui",
+        "workspace"
+    ],
     "activationEvents": [
         "onStartupFinished"
     ],
@@ -41,6 +45,16 @@
             {
                 "command": "retroComputingThemes.toggleTextGlow",
                 "title": "Turn Text Glow On or Off",
+                "category": "Retro"
+            },
+            {
+                "command": "retroComputingThemes.useRetroFont",
+                "title": "Use Matching Retro Font",
+                "category": "Retro"
+            },
+            {
+                "command": "retroComputingThemes.restoreFont",
+                "title": "Switch Back to My Previous Font",
                 "category": "Retro"
             }
         ],
