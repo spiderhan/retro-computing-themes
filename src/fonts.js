@@ -25,8 +25,7 @@ async function useRetroFont(context) {
   const theme = currentTheme();
   const font = fonts.find((f) => f.themes.includes(theme));
   if (!font) {
-    const known = fonts.flatMap((f) => f.themes).join(', ');
-    vscode.window.showInformationMessage(`There is no matching font for "${theme}" yet. These themes have one: ${known}.`);
+    vscode.window.showInformationMessage(`There is no matching font for "${theme}" yet. The extension's README lists the themes that have one.`);
     return;
   }
 
@@ -52,10 +51,14 @@ async function useRetroFont(context) {
 
   const show = 'Show font file';
   const undo = 'Switch back';
-  const choice = await vscode.window.showInformationMessage(
-    `Font set to ${font.family}. If your code doesn't look different, install the font: open the font file, choose Install, then quit and reopen VS Code.`,
-    show, undo
-  );
+  // Fonts with no file belong to Microsoft or Apple, so they can be used but not included here.
+  const choice = font.file
+    ? await vscode.window.showInformationMessage(
+      `Font set to ${font.family}. If your code doesn't look different, install the font: open the font file, choose Install, then quit and reopen VS Code.`,
+      show, undo)
+    : await vscode.window.showInformationMessage(
+      `Font set to ${font.family}, which comes with ${font.comesWith}. On other computers you'll see a similar font instead.`,
+      undo);
   if (choice === show) {
     await vscode.commands.executeCommand('revealFileInOS', vscode.Uri.file(path.join(context.extensionPath, 'fonts', font.file)));
   } else if (choice === undo) {
