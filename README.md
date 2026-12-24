@@ -89,6 +89,11 @@ The effects cover the code itself, not the side panel, the terminal or the empty
 | BBC Micro, Teletext                          | Bedstead, the Teletext (Mode 7) lettering            |
 | Windows 3.1, 95, 98, Hot Dog Stand           | Fixedsys Excelsior, after the old Windows Fixedsys   |
 | Commodore 64, Commodore 128                  | Sixtyfour, after the Commodore 64's lettering        |
+| Amstrad CPC 464                              | Amstrad CPC 464, after the real one's lettering      |
+| Atari 800                                    | Atari ASCII, after the Atari 8-bit lettering         |
+| Atari ST                                     | Atarist, the Atari ST's high resolution lettering    |
+| Apple II                                     | Apple II Reimagined, after the Apple II's lettering  |
+| IBM Mainframe 3279                           | IBM 3270, after the IBM 3270 terminals               |
 | Amiga Workbench 1.3, 3.1                     | Workbench, after the Amiga's lettering               |
 | Macintosh 1984, Mac OS 8                     | ProFont, based on the old Mac's Monaco font          |
 | Terminal, Terminal Inverse, Amber Terminal   | VT323, after the VT320 terminal                      |
