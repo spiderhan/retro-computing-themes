@@ -21,7 +21,8 @@
         "prebuild": "node scripts/sync-themes.js",
         "build": "vsce package -o ../retro-computing-themes.vsix",
         "install-theme": "code --install-extension ../retro-computing-themes.vsix --force",
-        "release": "npm version patch --no-git-tag-version && npm run build && npm run install-theme"
+        "release": "npm version patch --no-git-tag-version && npm run build && npm run install-theme",
+        "test": "node --test"
     },
     "devDependencies": {
         "@vscode/vsce": "^4.1.1"
