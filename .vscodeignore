@@ -9,3 +9,4 @@ SECURITY.md
 CONTRIBUTING.md
 package-lock.json
 test/**
+images/**
