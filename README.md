@@ -1,7 +1,40 @@
 # Retro Computing Themes
 
 VS Code colour themes inspired by classic computers: Windows 95, 98 and XP, Mac OS 8,
-the BBC Micro and green-screen terminals. Pick one with **Ctrl+K Ctrl+T**.
+the BBC Micro and green-screen terminals.
+
+## Install
+
+You need [Node.js](https://nodejs.org) 22 or newer, and VS Code.
+
+1. Download this project (green **Code** button on GitHub > **Download ZIP**, then unzip it) or clone it.
+2. Open a terminal in the project folder and run:
+
+   ```
+   npm install
+   npm run build
+   npm run install-theme
+   ```
+
+3. Reload VS Code (Ctrl+Shift+P > "Reload Window", or Cmd+Shift+P on a Mac).
+
+If the last command says `code` can't be found, install the file by hand instead: in VS Code's
+Extensions panel, click **...** > **Install from VSIX** and choose `retro-computing-themes.vsix`,
+which is in the folder that contains the project folder.
+
+## Pick a theme
+
+Press **Ctrl+K Ctrl+T** (**Cmd+K Cmd+T** on a Mac) and choose one.
+They are grouped here the way VS Code lists them:
+
+| Under "light"      | Under "dark"           |
+|--------------------|------------------------|
+| Windows 95 Classic | Windows 95 Dark        |
+| Windows 95 Normal  | Windows 95 Dark Normal |
+| Windows 98         | Windows 98 Dark        |
+| Windows XP         | Terminal               |
+| Mac OS 8           | Terminal Inverse       |
+|                    | BBC Micro              |
 
 ## What's where
 
@@ -13,13 +46,12 @@ the BBC Micro and green-screen terminals. Pick one with **Ctrl+K Ctrl+T**.
 | `scripts/`      | Helpers used by the commands below (no need to edit)      |
 | `notes/`        | Old explanation notes and a code sample for testing colours |
 
-The finished install file, `retro-computing-themes.vsix`, is saved one level up in `vscode themes`.
-
-## First time only
-
-Run `npm install` in this folder.
+The finished install file, `retro-computing-themes.vsix`, is saved one level up, in the
+folder that contains this project folder.
 
 ## Add a new theme
+
+Run `npm install` first if you haven't already.
 
 1. `npm run new-theme -- "Amiga Workbench"` makes a light starting theme
    (add `dark` on the end for a dark one).
@@ -29,11 +61,14 @@ Run `npm install` in this folder.
 5. Reload VS Code (Ctrl+Shift+P > "Reload Window").
 
 You can also just drop any theme `.json` file into `themes/` - `npm run release` picks it up.
-Its name in the theme picker comes from the `"name"` line inside the file.
+A new theme's name in the theme picker comes from the `"name"` line inside the file.
 
 ## Change an existing theme
 
 Edit its file in `themes/`, then `npm run release` and reload VS Code.
+
+To rename it, change its `"label"` in `package.json`. Changing `"name"` in the theme file won't
+rename a theme that's already in the list.
 
 ## Remove a theme
 
