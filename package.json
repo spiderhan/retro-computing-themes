@@ -38,6 +38,11 @@
     "contributes": {
         "commands": [
             {
+                "command": "retroComputingThemes.openDashboard",
+                "title": "Open Theme Dashboard",
+                "category": "Retro"
+            },
+            {
                 "command": "retroComputingThemes.toggleScanLines",
                 "title": "Turn Scan Lines On or Off",
                 "category": "Retro"
