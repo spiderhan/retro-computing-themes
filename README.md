@@ -27,9 +27,13 @@ which is in the folder that contains the project folder.
 
 ### The dashboard
 
-Press **Ctrl+Shift+P** (**Cmd+Shift+P** on a Mac) and run **Retro: Open Theme Dashboard**. It shows a
-preview of every theme, grouped by type of computer. Click one to use it. The scan lines, text glow and
-matching font are at the top, with a button to go back to the theme you had before.
+Click the **Retro Themes** icon (a little computer) in the bar on the left of VS Code. It lists the themes
+by type of computer: click one to use it, or click **Open dashboard with previews** at the top.
+The dashboard also opens by itself the first time, and from **Ctrl+Shift+P** (**Cmd+Shift+P** on a Mac)
+with **Retro: Open Theme Dashboard**.
+
+The dashboard shows a preview of every theme. Click one to use it. The scan lines, text glow and matching
+font are at the top, with a button to go back to the theme you had before.
 
 While a retro theme is in use, the **Retro** button at the bottom right of VS Code opens it too.
 

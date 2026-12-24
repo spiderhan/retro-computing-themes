@@ -10,6 +10,7 @@ const fonts = require('./fonts.json');
 
 const SECTION = 'retroComputingThemes';
 const COMMAND = `${SECTION}.openDashboard`;
+const SHOWN = 'dashboardShown';
 const STRENGTHS = ['light', 'medium', 'strong'];
 
 let panel; // the open dashboard, if there is one
@@ -104,6 +105,8 @@ function activate(context) {
   context.subscriptions.push(
     button,
     vscode.commands.registerCommand(COMMAND, () => open(context)),
+    // Used by the list in the left-hand bar, so it is not in the Ctrl+Shift+P list.
+    vscode.commands.registerCommand(`${SECTION}.useTheme`, (label) => labels.includes(label) && useTheme(label)),
     vscode.workspace.onDidChangeConfiguration((e) => {
       if (['workbench', 'window', SECTION].some((s) => e.affectsConfiguration(s))) refresh();
     }),
@@ -111,6 +114,12 @@ function activate(context) {
     { dispose: () => panel && panel.dispose() }
   );
   refresh();
+
+  // The first time after installing, open by itself so people can find it.
+  if (!context.globalState.get(SHOWN)) {
+    context.globalState.update(SHOWN, true);
+    open(context);
+  }
 }
 
 module.exports = { activate };
