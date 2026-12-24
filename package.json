@@ -24,7 +24,7 @@
         "release": "npm version patch --no-git-tag-version && npm run build && npm run install-theme"
     },
     "devDependencies": {
-        "@vscode/vsce": "^3.2.0"
+        "@vscode/vsce": "^4.1.1"
     },
     "contributes": {
         "themes": [
