@@ -3,19 +3,89 @@
         "family": "Bedstead",
         "size": 20,
         "file": "Bedstead.otf",
-        "themes": ["BBC Micro"]
+        "themes": [
+            "BBC Micro",
+            "Teletext"
+        ]
     },
     {
         "family": "Fixedsys Excelsior 301",
         "size": 16,
         "file": "FixedsysExcelsior.ttf",
         "themes": [
+            "Windows 3.1",
+            "Hot Dog Stand",
             "Windows 95 Classic",
             "Windows 95 Normal",
             "Windows 95 Dark",
             "Windows 95 Dark Normal",
             "Windows 98",
             "Windows 98 Dark"
+        ]
+    },
+    {
+        "family": "Sixtyfour",
+        "size": 14,
+        "file": "Sixtyfour.ttf",
+        "themes": [
+            "Commodore 64",
+            "Commodore 128"
+        ]
+    },
+    {
+        "family": "Workbench",
+        "size": 16,
+        "file": "Workbench.ttf",
+        "themes": [
+            "Amiga Workbench 1.3",
+            "Amiga Workbench 3.1"
+        ]
+    },
+    {
+        "family": "ProFontIIx",
+        "size": 14,
+        "file": "ProFontIIx.ttf",
+        "themes": [
+            "Macintosh 1984",
+            "Mac OS 8"
+        ]
+    },
+    {
+        "family": "VT323",
+        "size": 20,
+        "file": "VT323.ttf",
+        "themes": [
+            "Terminal",
+            "Terminal Inverse",
+            "Amber Terminal"
+        ]
+    },
+    {
+        "family": "Unscii 16",
+        "size": 16,
+        "file": "Unscii16.ttf",
+        "themes": [
+            "MS-DOS",
+            "CGA",
+            "Norton Commander",
+            "Turbo Pascal"
+        ]
+    },
+    {
+        "family": "Lucida Console",
+        "size": 14,
+        "comesWith": "Windows",
+        "themes": [
+            "Windows 2000",
+            "Windows XP"
+        ]
+    },
+    {
+        "family": "Monaco",
+        "size": 13,
+        "comesWith": "macOS",
+        "themes": [
+            "Mac OS X Aqua"
         ]
     }
 ]

@@ -76,11 +76,11 @@ test('a font changed by hand is left alone', async () => {
 });
 
 test('a theme with no font changes nothing', async () => {
-  user['workbench.colorTheme'] = 'Mac OS 8';
+  user['workbench.colorTheme'] = 'Default Dark Modern';
   const before = { ...user };
   await commands.useRetroFont();
   assert.deepEqual(user, before);
-  assert.match(messages[0], /no matching font for "Mac OS 8"/);
+  assert.match(messages[0], /no matching font for "Default Dark Modern"/);
 });
 
 test('follows the preferred theme when VS Code matches the computer', async () => {
@@ -104,15 +104,25 @@ test('the buttons show the font file and switch back', async () => {
   assert.ok(!('editor.fontFamily' in user));
 });
 
+test('a font that comes with the computer has no file to show', async () => {
+  user['workbench.colorTheme'] = 'Windows XP';
+  await commands.useRetroFont();
+  assert.match(messages[0], /Lucida Console, which comes with Windows/);
+  assert.equal(revealed, undefined);
+});
+
 test('switching back with nothing switched on is harmless', async () => {
   await commands.restoreFont();
   assert.match(messages[0], /nothing to switch back/);
 });
 
 test('every font has its file and every theme name is real', () => {
+  const all = require('../src/fonts.json').flatMap((f) => f.themes);
+  assert.equal(new Set(all).size, all.length, 'a theme is listed twice');
   const labels = require('../package.json').contributes.themes.map((t) => t.label);
   for (const f of require('../src/fonts.json')) {
-    assert.ok(fs.existsSync(path.join(root, 'fonts', f.file)), f.file);
+    if (f.file) assert.ok(fs.existsSync(path.join(root, 'fonts', f.file)), f.file);
+    else assert.ok(f.comesWith, f.family);
     for (const t of f.themes) assert.ok(labels.includes(t), t);
   }
 });
