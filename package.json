@@ -63,6 +63,23 @@
                 "category": "Retro"
             }
         ],
+        "viewsContainers": {
+            "activitybar": [
+                {
+                    "id": "retroComputingThemes",
+                    "title": "Retro Themes",
+                    "icon": "src/retro-icon.svg"
+                }
+            ]
+        },
+        "views": {
+            "retroComputingThemes": [
+                {
+                    "id": "retroComputingThemes.list",
+                    "name": "Themes"
+                }
+            ]
+        },
         "configuration": {
             "title": "Retro Computing Themes",
             "properties": {
