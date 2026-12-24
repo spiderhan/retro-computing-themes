@@ -43,20 +43,23 @@ They are grouped here the way VS Code lists them:
 | `themes/`       | **The themes** - one `.json` file per theme. This is all you normally touch. |
 | `icon.png`      | Icon shown in VS Code's Extensions list                   |
 | `package.json`  | Extension settings - the theme list updates itself        |
-| `extension.js`  | Draws the optional scan lines                             |
+| `extension.js`, `src/` | The code for the optional CRT effects              |
 | `scripts/`      | Helpers used by the commands below (no need to edit)      |
 | `notes/`        | Old explanation notes and a code sample for testing colours |
 
 The finished install file, `retro-computing-themes.vsix`, is saved one level up, in the
 folder that contains this project folder.
 
-## Scan lines
+## Old monitor (CRT) effects
 
-For an old CRT look, press **Ctrl+Shift+P** (**Cmd+Shift+P** on a Mac) and run
-**Retro: Turn Scan Lines On or Off**. They are off to start with and work with any theme.
+Press **Ctrl+Shift+P** (**Cmd+Shift+P** on a Mac) and run either of these. Both are off to start with
+and work with any theme:
 
-To make them fainter or stronger, search for "scan line" in VS Code's settings.
-They show behind the code itself, not in the side panel, the terminal or the empty space below the last line.
+- **Retro: Turn Scan Lines On or Off** draws faint lines behind your code.
+- **Retro: Turn Text Glow On or Off** makes code glow. It only shows on dark themes.
+
+To make the scan lines fainter or stronger, search for "scan line" in VS Code's settings.
+The effects cover the code itself, not the side panel, the terminal or the empty space below the last line.
 
 ## Add a new theme
 

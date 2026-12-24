@@ -36,6 +36,11 @@
                 "command": "retroComputingThemes.toggleScanLines",
                 "title": "Turn Scan Lines On or Off",
                 "category": "Retro"
+            },
+            {
+                "command": "retroComputingThemes.toggleTextGlow",
+                "title": "Turn Text Glow On or Off",
+                "category": "Retro"
             }
         ],
         "configuration": {
@@ -55,6 +60,11 @@
                     ],
                     "default": "medium",
                     "description": "How visible the scan lines are."
+                },
+                "retroComputingThemes.textGlow": {
+                    "type": "boolean",
+                    "default": false,
+                    "description": "Make code glow, like phosphor on an old CRT screen. Dark themes only."
                 }
             }
         },
