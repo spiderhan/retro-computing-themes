@@ -72,6 +72,63 @@
         ]
     },
     {
+        "family": "Amstrad CPC 464",
+        "size": 14,
+        "file": "AmstradCPC464.ttf",
+        "themes": [
+            "Amstrad CPC 464"
+        ]
+    },
+    {
+        "family": "Atari ASCII",
+        "size": 14,
+        "file": "AtariASCII.ttf",
+        "themes": [
+            "Atari 800"
+        ]
+    },
+    {
+        "family": "Atarist",
+        "size": 16,
+        "file": "Atarist.ttf",
+        "themes": [
+            "Atari ST"
+        ]
+    },
+    {
+        "family": "Apple II Reimagined",
+        "size": 16,
+        "file": "AppleIIReimagined.otf",
+        "themes": [
+            "Apple II"
+        ]
+    },
+    {
+        "family": "IBM 3270",
+        "size": 18,
+        "file": "IBM3270.ttf",
+        "themes": [
+            "IBM Mainframe 3279"
+        ]
+    },
+    {
+        "family": "ZX Spectrum",
+        "size": 14,
+        "download": "https://github.com/Pixel-Matter/polyglot-8bit-fonts/blob/main/zx-spectrum/zx-spectrum.ttf",
+        "themes": [
+            "ZX Spectrum",
+            "ZX Spectrum Black"
+        ]
+    },
+    {
+        "family": "MSX",
+        "size": 16,
+        "download": "https://github.com/Pixel-Matter/polyglot-8bit-fonts/blob/main/msx/msx.ttf",
+        "themes": [
+            "MSX"
+        ]
+    },
+    {
         "family": "Lucida Console",
         "size": 14,
         "comesWith": "Windows",

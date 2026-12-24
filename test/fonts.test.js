@@ -20,7 +20,8 @@ const say = async (text) => { messages.push(text); const a = answer; answer = un
 const vscode = {
   ColorThemeKind: { Light: 1, Dark: 2 },
   ConfigurationTarget: { Global: 1 },
-  Uri: { file: (p) => p },
+  Uri: { file: (p) => p, parse: (p) => p },
+  env: { openExternal: async (url) => { revealed = url; } },
   workspace: { getConfiguration: config },
   window: {
     activeColorTheme: { kind: 2 },
@@ -104,6 +105,14 @@ test('the buttons show the font file and switch back', async () => {
   assert.ok(!('editor.fontFamily' in user));
 });
 
+test('a font that is not included opens its download page', async () => {
+  user['workbench.colorTheme'] = 'ZX Spectrum';
+  answer = 'Get the font';
+  await commands.useRetroFont();
+  assert.match(messages[0], /download it/);
+  assert.match(revealed, /zx-spectrum\.ttf$/);
+});
+
 test('a font that comes with the computer has no file to show', async () => {
   user['workbench.colorTheme'] = 'Windows XP';
   await commands.useRetroFont();
@@ -122,7 +131,7 @@ test('every font has its file and every theme name is real', () => {
   const labels = require('../package.json').contributes.themes.map((t) => t.label);
   for (const f of require('../src/fonts.json')) {
     if (f.file) assert.ok(fs.existsSync(path.join(root, 'fonts', f.file)), f.file);
-    else assert.ok(f.comesWith, f.family);
+    else assert.ok(f.comesWith || /^https:/.test(f.download), f.family);
     for (const t of f.themes) assert.ok(labels.includes(t), t);
   }
 });
