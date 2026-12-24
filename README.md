@@ -4,6 +4,18 @@
 Commodore 64, ZX Spectrum and BBC Micro, desktops such as the Amiga, NeXTSTEP, Windows 95 and Mac OS,
 and DOS and green-screen terminals.
 
+| ![Commodore 64 theme](images/commodore-64.png) | ![BBC Micro theme](images/bbc-micro.png) |
+|:---:|:---:|
+| **Commodore 64** | **BBC Micro** |
+| ![Atari 800 theme](images/atari-800.png) | ![Amiga Workbench 1.3 theme](images/amiga-workbench-1-3.png) |
+| **Atari 800** | **Amiga Workbench 1.3** |
+| ![Macintosh 1984 theme](images/macintosh-1984.png) | ![Turbo Pascal theme](images/turbo-pascal.png) |
+| **Macintosh 1984** | **Turbo Pascal** |
+| ![Windows 3.1 theme](images/windows-3-1.png) | ![Hot Dog Stand theme](images/hot-dog-stand.png) |
+| **Windows 3.1** | **Hot Dog Stand** |
+
+These are shown with their matching [retro fonts](#retro-fonts), which are optional.
+
 ## Install
 
 You need [Node.js](https://nodejs.org) 22 or newer, and VS Code.
@@ -31,6 +43,8 @@ Click the **Retro Themes** icon (a little computer) in the bar on the left of VS
 by type of computer: click one to use it, or click **Open dashboard with previews** at the top.
 The dashboard also opens by itself the first time, and from **Ctrl+Shift+P** (**Cmd+Shift+P** on a Mac)
 with **Retro: Open Theme Dashboard**.
+
+![The dashboard, with the theme list on the left](images/dashboard.png)
 
 The dashboard shows a preview of every theme. Click one to use it. The scan lines, text glow and matching
 font are at the top, with a button to go back to the theme you had before.
@@ -78,6 +92,7 @@ They are grouped here the way VS Code lists them:
 | `package.json`  | Extension settings - the theme list updates itself        |
 | `extension.js`, `src/` | The code for the optional CRT effects and fonts    |
 | `fonts/`        | The retro fonts, and who made them                        |
+| `images/`       | The pictures in this README                               |
 | `test/`         | Checks for the font commands - run them with `npm test`   |
 | `scripts/`      | Helpers used by the commands below (no need to edit)      |
 | `notes/`        | Old explanation notes and a code sample for testing colours |
@@ -86,6 +101,8 @@ The finished install file, `retro-computing-themes.vsix`, is saved one level up,
 folder that contains this project folder.
 
 ## Old monitor (CRT) effects
+
+![The Amber Terminal theme with scan lines and text glow on](images/amber-terminal.png)
 
 Press **Ctrl+Shift+P** (**Cmd+Shift+P** on a Mac) and run either of these. Both are off to start with
 and work with any theme:
