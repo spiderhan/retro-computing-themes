@@ -49,20 +49,22 @@ async function useRetroFont(context) {
     return;
   }
 
-  const show = 'Show font file';
+  // Most font files are included. Those with a stricter licence are downloaded from their own page,
+  // and those that belong to Microsoft or Apple come with the computer.
+  const show = font.file ? 'Show font file' : 'Get the font';
   const undo = 'Switch back';
-  // Fonts with no file belong to Microsoft or Apple, so they can be used but not included here.
-  const choice = font.file
-    ? await vscode.window.showInformationMessage(
-      `Font set to ${font.family}. If your code doesn't look different, install the font: open the font file, choose Install, then quit and reopen VS Code.`,
-      show, undo)
-    : await vscode.window.showInformationMessage(
-      `Font set to ${font.family}, which comes with ${font.comesWith}. On other computers you'll see a similar font instead.`,
-      undo);
-  if (choice === show) {
-    await vscode.commands.executeCommand('revealFileInOS', vscode.Uri.file(path.join(context.extensionPath, 'fonts', font.file)));
-  } else if (choice === undo) {
+  const install = `Font set to ${font.family}. If your code doesn't look different, install the font:`;
+  let text = `${install} open the font file, choose Install, then quit and reopen VS Code.`;
+  if (font.download) text = `${install} download it, open the file, choose Install, then quit and reopen VS Code.`;
+  if (font.comesWith) text = `Font set to ${font.family}, which comes with ${font.comesWith}. On other computers you'll see a similar font instead.`;
+
+  const choice = await vscode.window.showInformationMessage(text, ...(font.comesWith ? [undo] : [show, undo]));
+  if (choice === undo) {
     await restoreFont(context);
+  } else if (choice === show && font.file) {
+    await vscode.commands.executeCommand('revealFileInOS', vscode.Uri.file(path.join(context.extensionPath, 'fonts', font.file)));
+  } else if (choice === show) {
+    await vscode.env.openExternal(vscode.Uri.parse(font.download));
   }
 }
 

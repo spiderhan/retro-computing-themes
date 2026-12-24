@@ -112,6 +112,23 @@
         ]
     },
     {
+        "family": "ZX Spectrum",
+        "size": 14,
+        "download": "https://github.com/Pixel-Matter/polyglot-8bit-fonts/blob/main/zx-spectrum/zx-spectrum.ttf",
+        "themes": [
+            "ZX Spectrum",
+            "ZX Spectrum Black"
+        ]
+    },
+    {
+        "family": "MSX",
+        "size": 16,
+        "download": "https://github.com/Pixel-Matter/polyglot-8bit-fonts/blob/main/msx/msx.ttf",
+        "themes": [
+            "MSX"
+        ]
+    },
+    {
         "family": "Lucida Console",
         "size": 14,
         "comesWith": "Windows",
