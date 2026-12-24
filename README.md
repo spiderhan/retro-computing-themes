@@ -25,6 +25,16 @@ which is in the folder that contains the project folder.
 
 ## Pick a theme
 
+### The dashboard
+
+Press **Ctrl+Shift+P** (**Cmd+Shift+P** on a Mac) and run **Retro: Open Theme Dashboard**. It shows a
+preview of every theme, grouped by type of computer. Click one to use it. The scan lines, text glow and
+matching font are at the top, with a button to go back to the theme you had before.
+
+While a retro theme is in use, the **Retro** button at the bottom right of VS Code opens it too.
+
+### The theme list
+
 Press **Ctrl+K Ctrl+T** (**Cmd+K Cmd+T** on a Mac) and choose one.
 They are grouped here the way VS Code lists them:
 
@@ -127,6 +137,8 @@ Run `npm install` first if you haven't already.
 
 You can also just drop any theme `.json` file into `themes/` - `npm run release` picks it up.
 A new theme's name in the theme picker comes from the `"name"` line inside the file.
+
+The dashboard shows it under "Other". To put it in a group and give it a year, add it to `src/catalogue.json`.
 
 ## Change an existing theme
 

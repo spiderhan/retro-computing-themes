@@ -1,0 +1,29 @@
+/* The page uses VS Code's own colours, so it changes with the theme you pick. */
+* { box-sizing: border-box; }
+body { margin: 0; padding: 0 20px 32px; font: var(--vscode-font-size) var(--vscode-font-family); color: var(--vscode-editor-foreground); background: var(--vscode-editor-background); }
+[hidden] { display: none !important; }
+header { position: sticky; top: 0; z-index: 1; margin: 0 -20px; padding: 12px 20px; background: var(--vscode-editor-background); border-bottom: 1px solid var(--vscode-editor-foreground); }
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.row + .row { margin-top: 10px; }
+label { display: flex; align-items: center; gap: 6px; }
+input[type=search], select, header button { font: inherit; min-height: 28px; padding: 3px 8px; border: 1px solid var(--vscode-input-border, currentColor); }
+input[type=search], select { color: var(--vscode-input-foreground); background: var(--vscode-input-background); }
+input[type=search] { flex: 1 1 180px; min-width: 0; max-width: 360px; }
+header button { color: var(--vscode-button-foreground); background: var(--vscode-button-background); cursor: pointer; }
+header button:hover { background: var(--vscode-button-hoverBackground); }
+header button:disabled { opacity: .5; cursor: default; }
+h2 { margin: 24px 0 12px; font-size: 1.4em; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); gap: 18px; }
+.theme { display: block; width: 100%; padding: 0; border: 0; font: inherit; color: inherit; background: none; text-align: left; cursor: pointer; }
+.screen { display: block; overflow: hidden; border: 2px solid; font: 12px/18px Consolas, Menlo, monospace; white-space: pre; }
+.bar { display: flex; justify-content: space-between; padding: 2px 8px; }
+.middle { display: grid; grid-template-columns: 76px 1fr; }
+.side, .code { display: block; overflow: hidden; height: 122px; padding: 6px 8px; }
+.name { display: flex; justify-content: space-between; gap: 8px; margin-top: 6px; }
+.name b { font-size: 1.1em; }
+.theme[aria-pressed=true] .screen { outline: 3px solid var(--vscode-editor-foreground); outline-offset: 3px; }
+.theme:hover .name b { text-decoration: underline; }
+:focus-visible { outline: 2px solid var(--vscode-focusBorder, currentColor); outline-offset: 2px; }
+.scan .code { background-image: linear-gradient(var(--line) 1px, transparent 1px); background-size: 100% 3px; }
+.glow .dark .code { text-shadow: 0 0 2px currentColor, 0 0 8px currentColor; }
+.glow .dark .code span { text-shadow: 0 0 2px currentColor, 0 0 8px currentColor; }

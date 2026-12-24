@@ -4,30 +4,11 @@
 // - Existing entries (and their labels) are left alone.
 const fs = require('fs');
 const path = require('path');
+const { readJsonc } = require('../src/jsonc');
 
 const root = path.join(__dirname, '..');
 const pkgPath = path.join(root, 'package.json');
 const themesDir = path.join(root, 'themes');
-
-// Theme files may contain // and /* */ comments and trailing commas, which plain JSON.parse rejects.
-function readJsonc(file) {
-  const src = fs.readFileSync(file, 'utf8');
-  let out = '', inStr = false;
-  for (let i = 0; i < src.length; i++) {
-    const ch = src[i];
-    if (inStr) {
-      out += ch;
-      if (ch === '\\') { out += src[++i]; continue; }
-      if (ch === '"') inStr = false;
-      continue;
-    }
-    if (ch === '"') { inStr = true; out += ch; continue; }
-    if (ch === '/' && src[i + 1] === '/') { while (i < src.length && src[i] !== '\n') i++; out += '\n'; continue; }
-    if (ch === '/' && src[i + 1] === '*') { i = src.indexOf('*/', i + 2) + 1; continue; }
-    out += ch;
-  }
-  return JSON.parse(out.replace(/,(\s*[}\]])/g, '$1'));
-}
 
 const uiThemeFor = (type) =>
   type === 'dark' ? 'vs-dark' : type === 'hc' || type === 'hcDark' ? 'hc-black' : type === 'hcLight' ? 'hc-light' : 'vs';

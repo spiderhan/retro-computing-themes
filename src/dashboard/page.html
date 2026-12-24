@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="{{csp}}">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Retro Themes</title>
+<style>{{faces}}</style>
+<link rel="stylesheet" href="{{style}}">
+</head>
+<body>
+<header>
+  <div class="row">
+    <input id="search" type="search" placeholder="Search themes" aria-label="Search themes">
+    <select id="group" aria-label="Type of computer"><option value="">All computers</option></select>
+    <select id="shade" aria-label="Light or dark"><option value="">Light and dark</option><option value="light">Light</option><option value="dark">Dark</option></select>
+    <button id="back" hidden></button>
+  </div>
+  <div class="row">
+    <label><input id="scanLines" type="checkbox"> Scan lines</label>
+    <select id="scanLineStrength" aria-label="Scan line strength"><option value="light">Faint</option><option value="medium">Medium</option><option value="strong">Strong</option></select>
+    <label title="Only shows on dark themes"><input id="textGlow" type="checkbox"> Text glow (dark themes)</label>
+    <button id="useFont">Use matching font</button>
+    <button id="restoreFont">Switch back to my font</button>
+  </div>
+</header>
+<main id="themes"></main>
+<p id="none" hidden>No themes match.</p>
+<script nonce="{{nonce}}" type="application/json" id="data">{{themes}}</script>
+<script nonce="{{nonce}}" src="{{script}}"></script>
+</body>
+</html>
