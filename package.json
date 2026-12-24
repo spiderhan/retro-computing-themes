@@ -16,6 +16,10 @@
     "categories": [
         "Themes"
     ],
+    "main": "./extension.js",
+    "activationEvents": [
+        "onStartupFinished"
+    ],
     "scripts": {
         "new-theme": "node scripts/new-theme.js",
         "prebuild": "node scripts/sync-themes.js",
@@ -27,6 +31,43 @@
         "@vscode/vsce": "^4.1.1"
     },
     "contributes": {
+        "commands": [
+            {
+                "command": "retroComputingThemes.toggleScanLines",
+                "title": "Turn Scan Lines On or Off",
+                "category": "Retro"
+            },
+            {
+                "command": "retroComputingThemes.toggleTextGlow",
+                "title": "Turn Text Glow On or Off",
+                "category": "Retro"
+            }
+        ],
+        "configuration": {
+            "title": "Retro Computing Themes",
+            "properties": {
+                "retroComputingThemes.scanLines": {
+                    "type": "boolean",
+                    "default": false,
+                    "description": "Draw faint scan lines behind your code, like an old CRT screen."
+                },
+                "retroComputingThemes.scanLineStrength": {
+                    "type": "string",
+                    "enum": [
+                        "light",
+                        "medium",
+                        "strong"
+                    ],
+                    "default": "medium",
+                    "description": "How visible the scan lines are."
+                },
+                "retroComputingThemes.textGlow": {
+                    "type": "boolean",
+                    "default": false,
+                    "description": "Make code glow, like phosphor on an old CRT screen. Dark themes only."
+                }
+            }
+        },
         "themes": [
             {
                 "label": "Windows 95 Classic",
