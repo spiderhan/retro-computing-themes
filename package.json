@@ -17,6 +17,10 @@
         "Themes"
     ],
     "main": "./extension.js",
+    "extensionKind": [
+        "ui",
+        "workspace"
+    ],
     "activationEvents": [
         "onStartupFinished"
     ],
@@ -25,7 +29,8 @@
         "prebuild": "node scripts/sync-themes.js",
         "build": "vsce package -o ../retro-computing-themes.vsix",
         "install-theme": "code --install-extension ../retro-computing-themes.vsix --force",
-        "release": "npm version patch --no-git-tag-version && npm run build && npm run install-theme"
+        "release": "npm version patch --no-git-tag-version && npm run build && npm run install-theme",
+        "test": "node --test"
     },
     "devDependencies": {
         "@vscode/vsce": "^4.1.1"
@@ -40,6 +45,16 @@
             {
                 "command": "retroComputingThemes.toggleTextGlow",
                 "title": "Turn Text Glow On or Off",
+                "category": "Retro"
+            },
+            {
+                "command": "retroComputingThemes.useRetroFont",
+                "title": "Use Matching Retro Font",
+                "category": "Retro"
+            },
+            {
+                "command": "retroComputingThemes.restoreFont",
+                "title": "Switch Back to My Previous Font",
                 "category": "Retro"
             }
         ],

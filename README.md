@@ -62,7 +62,9 @@ They are grouped here the way VS Code lists them:
 | `themes/`       | **The themes** - one `.json` file per theme. This is all you normally touch. |
 | `icon.png`      | Icon shown in VS Code's Extensions list                   |
 | `package.json`  | Extension settings - the theme list updates itself        |
-| `extension.js`, `src/` | The code for the optional CRT effects              |
+| `extension.js`, `src/` | The code for the optional CRT effects and fonts    |
+| `fonts/`        | The retro fonts, and who made them                        |
+| `test/`         | Checks for the font commands - run them with `npm test`   |
 | `scripts/`      | Helpers used by the commands below (no need to edit)      |
 | `notes/`        | Old explanation notes and a code sample for testing colours |
 
@@ -79,6 +81,23 @@ and work with any theme:
 
 To make the scan lines fainter or stronger, search for "scan line" in VS Code's settings.
 The effects cover the code itself, not the side panel, the terminal or the empty space below the last line.
+
+## Retro fonts
+
+| Theme           | Font                                               |
+|-----------------|----------------------------------------------------|
+| BBC Micro       | Bedstead, the Teletext (Mode 7) lettering          |
+| Windows 95 / 98 | Fixedsys Excelsior, after the old Windows Fixedsys |
+
+1. Pick one of those themes, press **Ctrl+Shift+P** (**Cmd+Shift+P** on a Mac) and run
+   **Retro: Use Matching Retro Font**.
+2. First time only: click **Show font file**, open the file and choose **Install**. Then quit and reopen VS Code.
+
+**Retro: Switch Back to My Previous Font** undoes it. The font doesn't follow the theme by itself, so run
+the first command again after changing theme. It changes your code and the terminal, not VS Code's menus.
+
+Both fonts are free to share. See [fonts/README.md](fonts/README.md) for who made them.
+To give another theme a font, edit `src/fonts.json`.
 
 ## Add a new theme
 
