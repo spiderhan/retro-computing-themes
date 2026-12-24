@@ -1,7 +1,7 @@
 {
     "name": "retro-computing-themes",
     "displayName": "Retro Computing Themes",
-    "description": "Retro VS Code colour themes inspired by Windows 95/98/XP, Mac OS 8, the BBC Micro and green-screen terminals.",
+    "description": "47 retro VS Code colour themes inspired by old computers, from the Commodore 64, ZX Spectrum and Amiga to Windows 95, Mac OS and DOS.",
     "version": "1.0.0",
     "publisher": "hanmade",
     "license": "MIT",
@@ -82,6 +82,186 @@
                 "label": "BBC Micro",
                 "uiTheme": "vs-dark",
                 "path": "./themes/BBC-Micro-Color-Theme.json"
+            },
+            {
+                "label": "Amber Terminal",
+                "uiTheme": "vs-dark",
+                "path": "./themes/Amber-Terminal-Theme.json"
+            },
+            {
+                "label": "Amiga Workbench 1.3",
+                "uiTheme": "vs-dark",
+                "path": "./themes/Amiga-Workbench-1-3-Theme.json"
+            },
+            {
+                "label": "Amiga Workbench 3.1",
+                "uiTheme": "vs",
+                "path": "./themes/Amiga-Workbench-3-1-Theme.json"
+            },
+            {
+                "label": "Amstrad CPC 464",
+                "uiTheme": "vs-dark",
+                "path": "./themes/Amstrad-CPC-464-Theme.json"
+            },
+            {
+                "label": "Atari 800",
+                "uiTheme": "vs-dark",
+                "path": "./themes/Atari-800-Theme.json"
+            },
+            {
+                "label": "Atari ST",
+                "uiTheme": "vs",
+                "path": "./themes/Atari-ST-Theme.json"
+            },
+            {
+                "label": "BeOS",
+                "uiTheme": "vs",
+                "path": "./themes/BeOS-Theme.json"
+            },
+            {
+                "label": "CGA",
+                "uiTheme": "vs-dark",
+                "path": "./themes/CGA-Theme.json"
+            },
+            {
+                "label": "Commodore 128",
+                "uiTheme": "vs-dark",
+                "path": "./themes/Commodore-128-Theme.json"
+            },
+            {
+                "label": "Commodore 64",
+                "uiTheme": "vs-dark",
+                "path": "./themes/Commodore-64-Theme.json"
+            },
+            {
+                "label": "Commodore PET 2001",
+                "uiTheme": "vs-dark",
+                "path": "./themes/Commodore-PET-2001-Theme.json"
+            },
+            {
+                "label": "Commodore VIC-20",
+                "uiTheme": "vs",
+                "path": "./themes/Commodore-VIC-20-Theme.json"
+            },
+            {
+                "label": "MS-DOS",
+                "uiTheme": "vs-dark",
+                "path": "./themes/MS-DOS-Theme.json"
+            },
+            {
+                "label": "MSX",
+                "uiTheme": "vs-dark",
+                "path": "./themes/MSX-Theme.json"
+            },
+            {
+                "label": "Norton Commander",
+                "uiTheme": "vs-dark",
+                "path": "./themes/Norton-Commander-Theme.json"
+            },
+            {
+                "label": "OS/2 Warp",
+                "uiTheme": "vs",
+                "path": "./themes/OS-2-Warp-Theme.json"
+            },
+            {
+                "label": "Plan 9",
+                "uiTheme": "vs",
+                "path": "./themes/Plan-9-Theme.json"
+            },
+            {
+                "label": "Sun OpenWindows",
+                "uiTheme": "vs",
+                "path": "./themes/Sun-OpenWindows-Theme.json"
+            },
+            {
+                "label": "TI-99/4A",
+                "uiTheme": "vs",
+                "path": "./themes/TI-99-4A-Theme.json"
+            },
+            {
+                "label": "Turbo Pascal",
+                "uiTheme": "vs-dark",
+                "path": "./themes/Turbo-Pascal-Theme.json"
+            },
+            {
+                "label": "Unix CDE",
+                "uiTheme": "vs",
+                "path": "./themes/Unix-CDE-Theme.json"
+            },
+            {
+                "label": "Windows 2000",
+                "uiTheme": "vs",
+                "path": "./themes/Windows-2000-Theme.json"
+            },
+            {
+                "label": "Windows 3.1",
+                "uiTheme": "vs",
+                "path": "./themes/Windows-3-1-Theme.json"
+            },
+            {
+                "label": "ZX Spectrum Black",
+                "uiTheme": "vs-dark",
+                "path": "./themes/ZX-Spectrum-Black-Theme.json"
+            },
+            {
+                "label": "ZX Spectrum",
+                "uiTheme": "vs",
+                "path": "./themes/ZX-Spectrum-Theme.json"
+            },
+            {
+                "label": "Apple II",
+                "uiTheme": "vs-dark",
+                "path": "./themes/Apple-II-Theme.json"
+            },
+            {
+                "label": "Dragon 32",
+                "uiTheme": "vs",
+                "path": "./themes/Dragon-32-Theme.json"
+            },
+            {
+                "label": "Hot Dog Stand",
+                "uiTheme": "vs",
+                "path": "./themes/Hot-Dog-Stand-Theme.json"
+            },
+            {
+                "label": "IBM Mainframe 3279",
+                "uiTheme": "vs-dark",
+                "path": "./themes/IBM-Mainframe-3279-Theme.json"
+            },
+            {
+                "label": "Mac OS X Aqua",
+                "uiTheme": "vs",
+                "path": "./themes/Mac-OS-X-Aqua-Theme.json"
+            },
+            {
+                "label": "Macintosh 1984",
+                "uiTheme": "vs",
+                "path": "./themes/Macintosh-1984-Theme.json"
+            },
+            {
+                "label": "NeXTSTEP",
+                "uiTheme": "vs",
+                "path": "./themes/NeXTSTEP-Theme.json"
+            },
+            {
+                "label": "RISC OS",
+                "uiTheme": "vs",
+                "path": "./themes/RISC-OS-Theme.json"
+            },
+            {
+                "label": "SGI IRIX",
+                "uiTheme": "vs",
+                "path": "./themes/SGI-IRIX-Theme.json"
+            },
+            {
+                "label": "Sinclair QL",
+                "uiTheme": "vs-dark",
+                "path": "./themes/Sinclair-QL-Theme.json"
+            },
+            {
+                "label": "Teletext",
+                "uiTheme": "vs-dark",
+                "path": "./themes/Teletext-Theme.json"
             }
         ]
     }
