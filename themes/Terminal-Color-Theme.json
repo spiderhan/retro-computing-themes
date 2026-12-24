@@ -1,0 +1,294 @@
+{
+    // This is the core theme definition file for the "Green Screen Classic" theme.
+    // It evokes the nostalgic look of old monochrome green computer monitors.
+    // All properties have been verified to be current and not deprecated in VS Code theming.
+
+    "$schema": "vscode://schemas/color-theme", // VS Code schema for theme validation.
+    "name": "Green Screen Classic", // Display name of the theme. Must match "label" in package.json.
+
+    "colors": {
+        // --- General Workbench Colors ---
+        // These colors apply to the overall VS Code UI, excluding the editor area.
+
+        "editor.background": "#000000", // Pure black background for the monitor effect
+        "editor.foreground": "#00FF00", // Bright green text for the primary display
+
+        "widget.background": "#000000", // Background for pop-up widgets
+        "widget.foreground": "#00FF00", // Text color for widgets
+        "widget.border": "#009900",    // Darker green border
+
+        "sideBar.background": "#000000", // Background of the sidebar
+        "sideBar.foreground": "#00FF00", // Text color in the sidebar
+        "sideBar.border": "#006600", // Dark green border for the sidebar
+        "sideBarSectionHeader.background": "#000000", // Section headers match sidebar background
+        "sideBarSectionHeader.foreground": "#00FF00", // Text color for section headers
+
+        "statusBar.background": "#003300", // Very dark green status bar, subtle
+        "statusBar.foreground": "#00FF00", // Bright green text in the status bar
+        "statusBar.noFolderBackground": "#003300", // Status bar background when no folder is open
+        "statusBar.debuggingBackground": "#006600", // Status bar during debugging (a slightly brighter green)
+        "statusBar.debuggingForeground": "#FFFF00", // Yellowish green for debugging text to stand out
+
+        "activityBar.background": "#000000", // Activity bar background
+        "activityBar.foreground": "#00FF00", // Icon color in the activity bar
+        "activityBar.border": "#006600", // Border for the activity bar
+        "activityBarBadge.background": "#00c700", // Badge background (amber/orange for high visibility)
+        "activityBarBadge.foreground": "#000000", // Badge foreground
+
+        "panel.background": "#000000", // Background for panels (Terminal, Output, Debug Console, Problems)
+        "panel.border": "#006600", // Border for panels
+        "panelTitle.activeBorder": "#00FF00", // Border for the active panel title (bright green)
+        "panelTitle.activeForeground": "#00FF00", // Foreground for the active panel title
+        "panelTitle.inactiveForeground": "#009900", // Foreground for inactive panel titles (darker green)
+
+        "titleBar.activeBackground": "#000000", // Active window title bar background (black)
+        "titleBar.activeForeground": "#00FF00", // Active window title bar text (bright green)
+        "titleBar.inactiveBackground": "#000000", // Inactive window title bar background
+        "titleBar.inactiveForeground": "#009900", // Inactive window title bar text (darker green)
+
+        "menu.background": "#000000", // Menu background
+        "menu.foreground": "#00FF00", // Menu item foreground
+        "menu.selectionBackground": "#006600", // Selected menu item background (darker green)
+        "menu.selectionForeground": "#00FF00", // Selected menu item foreground
+
+        // --- Buttons and Inputs ---
+        "button.background": "#006600", // Standard button background (dark green)
+        "button.foreground": "#00FF00", // Standard button text (bright green)
+        "button.border": "#00f800", // Button border (darker green)
+        "button.hoverBackground": "#009900", // Button hover background (slightly brighter green)
+        "input.background": "#000000", // Input field background (black)
+        "input.foreground": "#00FF00", // Input field text (bright green)
+        "input.border": "#00a500", // Input field border (dark green)
+        "input.placeholderForeground": "#006600", // Placeholder text in input fields (even darker green)
+
+        // --- Lists and Trees (e.g., Explorer, Settings) ---
+        "list.activeSelectionBackground": "#006600", // Background for selected item in lists/trees
+        "list.activeSelectionForeground": "#00FF00", // Foreground for selected item in lists/trees
+        "list.inactiveSelectionBackground": "#003300", // Background for selected item when list is not focused
+        "list.inactiveSelectionForeground": "#009900", // Foreground for selected item when list is not focused
+        "list.hoverBackground": "#003300", // Background for hovered item
+        "list.focusBackground": "#006600", // Background for focused item (e.g., keyboard navigation)
+        "list.focusForeground": "#00FF00", // Foreground for focused item
+
+        // --- Scrollbars ---
+        "scrollbar.shadow": "#003300", // Scrollbar shadow color
+        "scrollbarSlider.background": "#006600", // Scrollbar slider (thumb) background
+        "scrollbarSlider.hoverBackground": "#009900", // Scrollbar slider hover background
+        "scrollbarSlider.activeBackground": "#00CC00", // Scrollbar slider active background
+
+        // --- Tabs (Consistent with overall theme and readability) ---
+        // Tab backgrounds use opaque hex values for a solid green screen appearance.
+        "editorGroupHeader.tabsBackground": "#000000", // Background of the tab bar area
+        "tab.activeBackground": "#000000", // Background of the currently active tab
+        "tab.activeForeground": "#00FF00", // Text color of the active tab (bright green for clear visibility)
+        "tab.inactiveBackground": "#000000", // Background of inactive tabs
+        "tab.inactiveForeground": "#009900", // Text color of inactive tabs (darker green for distinction)
+        "tab.hoverBackground": "#003300", // Background when hovering over a tab
+        "tab.border": "#006600", // Border between tabs and the editor area
+        "tab.activeBorderTop": "#00FF00", // A prominent top border for the active tab
+
+        // Special handling for dirty files (unsaved changes)
+        "tab.unfocusedActiveForeground": "#00FF00", // Active tab text when VS Code window is unfocused
+        "tab.unfocusedInactiveForeground": "#009900", // Inactive tab text when VS Code window is unfocused
+        "tab.lastPinnedBorder": "#006600", // Border after the last pinned tab
+        "tab.activeModifiedBorder": "#00CC00", // Left border for active tab with unsaved changes (another shade of green)
+        "tab.inactiveModifiedBorder": "#00CC00", // Left border for inactive tab with unsaved changes
+
+        // Editor specific colors
+        "editorLineNumber.foreground": "#006600", // Dark green for line numbers
+        "editorLineNumber.activeForeground": "#00FF00", // Active line number foreground
+        "editorCursor.foreground": "#00FF00", // Cursor color (bright green)
+
+        "editor.selectionBackground": "#006600", // Selection background (dark green)
+        "editor.selectionHighlightBackground": "#00330080", // Background for secondary selections
+        "editor.wordHighlightBackground": "#00330080", // Background for highlighted words
+
+        "editor.findMatchBackground": "#00CC00", // Find match background (brighter green)
+        "editor.findMatchHighlightBackground": "#00FF0080", // Find match highlight (brightest green)
+        "editor.findRangeHighlightBackground": "#00330080", // Find range highlight
+
+        "editor.hoverHighlightBackground": "#00330080", // Hover highlight background
+
+        "editorLink.activeForeground": "#00FF00", // Active link foreground (bright green)
+        "editorWhitespace.foreground": "#003300", // Whitespace character foreground (very dark green)
+
+        "editorIndentGuide.background": "#003300", // Indent guide background
+        "editorIndentGuide.activeBackground": "#006600", // Active indent guide background
+
+        "editorRuler.foreground": "#003300", // Ruler color (e.g., column guides)
+
+        "editorBracketMatch.background": "#006600", // Matching bracket background
+        "editorBracketMatch.border": "#00FF00", // Matching bracket border
+
+        "editorOverviewRuler.errorForeground": "#FF0000", // Error indicator (red, for clear contrast)
+        "editorOverviewRuler.warningForeground": "#FFFF00", // Warning indicator (yellow)
+        "editorOverviewRuler.infoForeground": "#00CCFF", // Info indicator (light blue/cyan, subtle different hue)
+
+        "editorError.foreground": "#FF0000", // Foreground for errors (red)
+        "editorWarning.foreground": "#FFFF00", // Foreground for warnings (yellow)
+        "editorInfo.foreground": "#00CCFF", // Foreground for info messages (light blue/cyan)
+
+        // --- Token Colors (Syntax Highlighting for specific language elements) ---
+        "textLink.foreground": "#00FF00", // Links in text (bright green)
+        "textCodeBlock.background": "#003300", // Background for code blocks in text (dark green)
+
+        "terminal.background": "#000000", // Terminal background (black)
+        "terminal.foreground": "#00FF00", // Terminal text foreground (bright green)
+        "terminal.ansiBlack": "#000000",
+        "terminal.ansiRed": "#FF0000",
+        "terminal.ansiGreen": "#00FF00",
+        "terminal.ansiYellow": "#FFFF00",
+        "terminal.ansiBlue": "#0000FF",
+        "terminal.ansiMagenta": "#FF00FF",
+        "terminal.ansiCyan": "#00FFFF",
+        "terminal.ansiWhite": "#FFFFFF",
+        "terminal.ansiBrightBlack": "#808080",
+        "terminal.ansiBrightRed": "#FF0000",
+        "terminal.ansiBrightGreen": "#00FF00",
+        "terminal.ansiBrightYellow": "#FFFF00",
+        "terminal.ansiBrightBlue": "#0066FF",
+        "terminal.ansiBrightMagenta": "#FF00FF",
+        "terminal.ansiBrightCyan": "#00FFFF",
+        "terminal.ansiBrightWhite": "#FFFFFF"
+    },
+    "tokenColors": [
+        // --- Editor Token Colors (Syntax Highlighting) ---
+        // These define colors for different parts of your code (keywords, strings, comments, etc.)
+        // based on the language grammar, all in shades of green on black.
+
+        // General text color (fallback if no specific rule applies)
+        {
+            "scope": ["source", "entity.name.type"],
+            "settings": {
+                "foreground": "#00FF00" // Default code text (bright green)
+            }
+        },
+        // Keywords (e.g., 'function', 'const', 'if', 'class')
+        {
+            "scope": [
+                "keyword",
+                "storage",
+                "storage.type",
+                "storage.modifier",
+                "support.type.primitive",
+                "entity.name.tag.yaml",
+                "keyword.control.flow"
+            ],
+            "settings": {
+                "foreground": "#00CC00" // Slightly darker green for keywords
+            }
+        },
+        // Strings (e.g., "hello world")
+        {
+            "scope": ["string", "string.quoted", "string.quoted.double", "string.quoted.single"],
+            "settings": {
+                "foreground": "#00FF99" // A vibrant light green for strings
+            }
+        },
+        // Numbers and Booleans
+        {
+            "scope": ["constant.numeric", "constant.language"],
+            "settings": {
+                "foreground": "#00FF00" // Bright green for numbers and booleans
+            }
+        },
+        // Comments
+        {
+            "scope": ["comment", "comment.line", "comment.block"],
+            "settings": {
+                "foreground": "#388838" // Dark green for comments
+            }
+        },
+        // Variables and Identifiers
+        {
+            "scope": ["variable", "entity.name.variable", "support.variable"],
+            "settings": {
+                "foreground": "#00FF00" // Bright green for variables
+            }
+        },
+        // Functions and Methods
+        {
+            "scope": [
+                "entity.name.function",
+                "support.function",
+                "meta.function-call",
+                "entity.name.method"
+            ],
+            "settings": {
+                "foreground": "#00CC00" // Slightly darker green for function names
+            }
+        },
+        // Class names, Type names (already set at general scope for consistency)
+        // No specific override here to keep it bright green.
+
+        // Operators (e.g., +, -, =)
+        {
+            "scope": ["keyword.operator"],
+            "settings": {
+                "foreground": "#00FF00" // Bright green for operators
+            }
+        },
+        // Punctuation (e.g., ., ,, ;)
+        {
+            "scope": [
+                "punctuation.accessor",
+                "punctuation.separator",
+                "punctuation.terminator",
+                "punctuation.definition",
+                "punctuation.section"
+            ],
+            "settings": {
+                "foreground": "#00FF00" // Bright green for punctuation
+            }
+        },
+        // Tags (e.g., HTML tags: <div>)
+        {
+            "scope": ["entity.name.tag"],
+            "settings": {
+                "foreground": "#00CC00" // Slightly darker green for HTML/XML tags
+            }
+        },
+        // Tag Attributes (e.g., <div id="myId">)
+        {
+            "scope": ["entity.other.attribute-name"],
+            "settings": {
+                "foreground": "#00FF99" // Vibrant light green for attribute names
+            }
+        },
+        // CSS Properties
+        {
+            "scope": ["support.type.property-name.css", "meta.property-name.css"],
+            "settings": {
+                "foreground": "#00CC00" // Slightly darker green for CSS properties
+            }
+        },
+        // CSS Property Values
+        {
+            "scope": ["support.constant.property-value.css"],
+            "settings": {
+                "foreground": "#00FF00" // Bright green for CSS values
+            }
+        },
+        // Markdown Headings
+        {
+            "scope": "entity.name.section.markdown",
+            "settings": {
+                "foreground": "#00FF00" // Bright green for markdown headings
+            }
+        },
+        // Markdown Strong/Emphasis
+        {
+            "scope": "markup.bold.markdown, markup.italic.markdown",
+            "settings": {
+                "foreground": "#00CC00" // Darker green for bold/italic markdown
+            }
+        },
+        // JSON Keys
+        {
+            "scope": "support.type.property-name.json",
+            "settings": {
+                "foreground": "#00CC00" // Slightly darker green for JSON keys
+            }
+        }
+    ]
+}

@@ -1,0 +1,301 @@
+{
+    // This is the core theme definition file for the macOS 8 Classic theme.
+    // It captures the iconic "Platinum" grey interface, along with classic Mac blues and highlights,
+    // refined based on the provided image for more accurate representation.
+    // All properties have been verified to be current and not deprecated in VS Code theming.
+
+    "$schema": "vscode://schemas/color-theme", // VS Code schema for theme validation.
+    "name": "macOS 8 Classic", // Display name of the theme. Must match "label" in package.json.
+
+    "colors": {
+        // --- General Workbench Colors ---
+        // These colors apply to the overall VS Code UI, excluding the editor area.
+
+        "editor.background": "#F0F0F0", // Platinum grey, typical for Mac OS 8 window content backgrounds (like the System Folder)
+        "editor.foreground": "#000000", // Default text color, black for readability
+
+        "widget.border": "#666666",    // Subtle border for widgets
+
+        "sideBar.background": "#E6E6E6", // Slightly darker platinum grey for sidebar to give subtle depth
+        "sideBar.foreground": "#000000", // Text color in the sidebar
+        "sideBar.border": "#585d8b", // A slightly deeper grey for sidebar border for better separation
+        "sideBarSectionHeader.background": "#E6E6E6", // Section headers match sidebar for consistent background
+        "sideBarSectionHeader.foreground": "#000000", // Text color for section headers
+
+        "statusBar.background": "#8f97e3", // Classic Mac blue for the status bar
+        "statusBar.foreground": "#FFFFFF", // Text color in the status bar
+        "statusBar.noFolderBackground": "#8F97E3", // Status bar background when no folder is open
+        "statusBar.debuggingBackground": "#CC3300", // Status bar during debugging (a distinct red)
+        "statusBar.debuggingForeground": "#FFFFFF", // Text color during debugging
+
+        "activityBar.background": "#8f97e3", // Activity bar background (consistent with sidebar)
+        "activityBar.foreground": "#FFFFFF", // Icon color in the activity bar
+        "activityBar.border": "#666666", // Border for the activity bar
+        "activityBarBadge.background": "#ffffff", // Badge background (orange/amber, common Mac highlight)
+        "activityBarBadge.foreground": "#000000", // Badge foreground
+
+        "panel.background": "#F0F0F0", // Background for panels (Terminal, Output, Debug Console, Problems)
+        "panel.border": "#666666", // Border for panels
+        "panelTitle.activeBorder": "#8F97E3", // Border for the active panel title (Mac blue)
+        "panelTitle.activeForeground": "#000000", // Foreground for the active panel title
+        "panelTitle.inactiveForeground": "#808080", // Foreground for inactive panel titles
+
+        "titleBar.activeBackground": "#8F97E3", // Active window title bar background (classic Mac blue)
+        "titleBar.activeForeground": "#FFFFFF", // Active window title bar text (white)
+        "titleBar.inactiveBackground": "#999999", // Inactive window title bar background (darker grey)
+        "titleBar.inactiveForeground": "#FFFFFF", // Inactive window title bar text
+
+        "menu.background": "#F0F0F0", // Menu background (e.g., File, Edit dropdowns)
+        "menu.foreground": "#000000", // Menu item foreground
+        "menu.selectionBackground": "#8F97E3", // Selected menu item background (Mac blue)
+        "menu.selectionForeground": "#FFFFFF", // Selected menu item foreground
+
+        // --- Buttons and Inputs ---
+        "button.background": "#CCCCCC", // Standard button background (medium grey, as seen in image)
+        "button.foreground": "#000000", // Standard button text
+        "button.border": "#000000", // Button border (darker grey for definition)
+        "button.hoverBackground": "#BBBBBB", // Button hover background (slightly darker for effect)
+        "input.background": "#FFFFFF", // Input field background (white)
+        "input.foreground": "#000000", // Input field text
+        "input.border": "#999999", // Input field border (darker grey for definition)
+        "input.placeholderForeground": "#808080", // Placeholder text in input fields
+
+        // --- Lists and Trees (e.g., Explorer, Settings) ---
+        "list.activeSelectionBackground": "#8F97E3", // Background for selected item in lists/trees (Mac blue)
+        "list.activeSelectionForeground": "#FFFFFF", // Foreground for selected item in lists/trees
+        "list.inactiveSelectionBackground": "#CCCCCC", // Background for selected item when list is not focused
+        "list.inactiveSelectionForeground": "#000000", // Foreground for selected item when list is not focused
+        "list.hoverBackground": "#E0E0E0", // Background for hovered item (slight differentiation)
+        "list.focusBackground": "#8F97E3", // Background for focused item (e.g., keyboard navigation)
+        "list.focusForeground": "#FFFFFF", // Foreground for focused item
+
+        // --- Scrollbars ---
+        "scrollbar.shadow": "#E0E0E0", // Scrollbar shadow color
+        "scrollbarSlider.background": "#BBBBBB", // Scrollbar slider (thumb) background
+        "scrollbarSlider.hoverBackground": "#999999", // Scrollbar slider hover background
+        "scrollbarSlider.activeBackground": "#888888", // Scrollbar slider active background
+
+        // --- Tabs (Consistent with overall theme and readability) ---
+        // Tab backgrounds use opaque hex values, matching the solid appearance of macOS 8 tabs.
+        "editorGroupHeader.tabsBackground": "#E6E6E6", // Background of the tab bar area (consistent with sidebar)
+        "tab.activeBackground": "#F0F0F0", // Background of the currently active tab (matches window/editor background)
+        "tab.activeForeground": "#000000", // Text color of the active tab (black for clear visibility)
+        "tab.inactiveBackground": "#E6E6E6", // Background of inactive tabs
+        "tab.inactiveForeground": "#808080", // Text color of inactive tabs (dark grey for distinction)
+        "tab.hoverBackground": "#CCCCCC", // Background when hovering over a tab
+        "tab.border": "#666666", // Border between tabs and the editor area
+        "tab.activeBorderTop": "#8F97E3", // A prominent top border for the active tab (Mac blue)
+
+        // Special handling for dirty files (unsaved changes)
+        "tab.unfocusedActiveForeground": "#000000", // Active tab text when VS Code window is unfocused
+        "tab.unfocusedInactiveForeground": "#808080", // Inactive tab text when VS Code window is unfocused
+        "tab.lastPinnedBorder": "#666666", // Border after the last pinned tab
+        "tab.activeModifiedBorder": "#009900", // Left border for active tab with unsaved changes (a standard green)
+        "tab.inactiveModifiedBorder": "#009900", // Left border for inactive tab with unsaved changes
+
+        // Editor specific colors
+        "editorLineNumber.foreground": "#BBBBBB", // Light grey for line numbers
+        "editorLineNumber.activeForeground": "#000000", // Active line number foreground
+        "editorCursor.foreground": "#000000", // Cursor color
+
+        "editor.selectionBackground": "#8F97E3", // Selection background (Mac blue)
+        "editor.selectionHighlightBackground": "#66666680", // Background for secondary selections
+        "editor.wordHighlightBackground": "#66666680", // Background for highlighted words
+
+        "editor.findMatchBackground": "#FFCC00", // Find match background (yellow/gold)
+        "editor.findMatchHighlightBackground": "#FFFF9980", // Find match highlight (light yellow)
+        "editor.findRangeHighlightBackground": "#66666680", // Find range highlight
+
+        "editor.hoverHighlightBackground": "#E0E0E080", // Hover highlight background
+
+        "editorLink.activeForeground": "#0000FF", // Active link foreground (standard blue link)
+        "editorWhitespace.foreground": "#E0E0E0", // Whitespace character foreground (very light grey)
+
+        "editorIndentGuide.background1": "#E0E0E0", // Indent guide background
+        "editorIndentGuide.activeBackground1": "#BBBBBB", // Active indent guide background
+
+        "editorRuler.foreground": "#E0E0E0", // Ruler color (e.g., column guides)
+
+        "editorBracketMatch.background": "#8F97E3", // Matching bracket background
+        "editorBracketMatch.border": "#FFFFFF", // Matching bracket border
+
+        "editorOverviewRuler.errorForeground": "#CC3300", // Error indicator in the overview ruler (red)
+        "editorOverviewRuler.warningForeground": "#FF9900", // Warning indicator in overview ruler (orange)
+        "editorOverviewRuler.infoForeground": "#8F97E3", // Info indicator in overview ruler (Mac blue)
+
+        "editorError.foreground": "#CC3300", // Foreground for errors (underlined text)
+        "editorWarning.foreground": "#FF9900", // Foreground for warnings
+        "editorInfo.foreground": "#8F97E3", // Foreground for info messages
+
+        // --- Token Colors (Syntax Highlighting for specific language elements) ---
+        "textLink.foreground": "#0000FF", // Links in text (e.g., markdown preview)
+        "textCodeBlock.background": "#E0E0E0", // Background for code blocks in text (e.g., markdown)
+
+        "terminal.background": "#FFFFFF", // Terminal background (white, common for Mac OS 8 consoles)
+        "terminal.foreground": "#000000", // Terminal text foreground (black)
+        "terminal.ansiBlack": "#000000",
+        "terminal.ansiRed": "#CC3300",
+        "terminal.ansiGreen": "#009900",
+        "terminal.ansiYellow": "#FFCC00",
+        "terminal.ansiBlue": "#8F97E3",
+        "terminal.ansiMagenta": "#993399",
+        "terminal.ansiCyan": "#009999",
+        "terminal.ansiWhite": "#BBBBBB",
+        "terminal.ansiBrightBlack": "#808080",
+        "terminal.ansiBrightRed": "#FF0000",
+        "terminal.ansiBrightGreen": "#00FF00",
+        "terminal.ansiBrightYellow": "#FFFF00",
+        "terminal.ansiBrightBlue": "#0066FF",
+        "terminal.ansiBrightMagenta": "#FF00FF",
+        "terminal.ansiBrightCyan": "#00FFFF",
+        "terminal.ansiBrightWhite": "#FFFFFF"
+    },
+    "tokenColors": [
+        // --- Editor Token Colors (Syntax Highlighting) ---
+        // These define colors for different parts of your code (keywords, strings, comments, etc.)
+        // based on the language grammar.
+
+        // General text color (fallback if no specific rule applies)
+        {
+            "scope": ["source"],
+            "settings": {
+                "foreground": "#000000" // Default code text (black)
+            }
+        },
+        // Keywords (e.g., 'function', 'const', 'if', 'class')
+        {
+            "scope": [
+                "keyword",
+                "storage",
+                "storage.type",
+                "storage.modifier",
+                "support.type.primitive",
+                "entity.name.tag.yaml",
+                "keyword.control.flow"
+            ],
+            "settings": {
+                "foreground": "#4C5CE3" // Mac blue for keywords
+            }
+        },
+        // Strings (e.g., "hello world")
+        {
+            "scope": ["string", "string.quoted", "string.quoted.double", "string.quoted.single"],
+            "settings": {
+                "foreground": "#993300" // A deep reddish-brown for strings
+            }
+        },
+        // Numbers and Booleans
+        {
+            "scope": ["constant.numeric", "constant.language"],
+            "settings": {
+                "foreground": "#007D00" // Green for numbers and booleans
+            }
+        },
+        // Comments
+        {
+            "scope": ["comment", "comment.line", "comment.block"],
+            "settings": {
+                "foreground": "#5a5a5ae0" // Dark grey for comments
+            }
+        },
+        // Variables and Identifiers
+        {
+            "scope": ["variable", "entity.name.variable", "support.variable"],
+            "settings": {
+                "foreground": "#000000" // Black for variables
+            }
+        },
+        // Functions and Methods
+        {
+            "scope": [
+                "entity.name.function",
+                "support.function",
+                "meta.function-call",
+                "entity.name.method"
+            ],
+            "settings": {
+                "foreground": "#a200ec" // Mac blue for function names
+            }
+        },
+        // Class names, Type names
+        {
+            "scope": [
+                "entity.name.type",
+                "entity.other.inherited-class",
+                "entity.name.class"
+            ],
+            "settings": {
+                "foreground": "#2a00c0" // A slightly brighter blue for class/type names
+            }
+        },
+        // Operators (e.g., +, -, =)
+        {
+            "scope": ["keyword.operator"],
+            "settings": {
+                "foreground": "#000000" // Black for operators
+            }
+        },
+        // Punctuation (e.g., ., ,, ;)
+        {
+            "scope": [
+                "punctuation.accessor",
+                "punctuation.separator",
+                "punctuation.terminator",
+                "punctuation.definition",
+                "punctuation.section"
+            ],
+            "settings": {
+                "foreground": "#000000" // Black for punctuation
+            }
+        },
+        // Tags (e.g., HTML tags: <div>)
+        {
+            "scope": ["entity.name.tag"],
+            "settings": {
+                "foreground": "#007D2A" // Mac blue for HTML/XML tags
+            }
+        },
+        // Tag Attributes (e.g., <div id="myId">)
+        {
+            "scope": ["entity.other.attribute-name"],
+            "settings": {
+                "foreground": "#993300" // Deep reddish-brown for attribute names
+            }
+        },
+        // CSS Properties
+        {
+            "scope": ["support.type.property-name.css", "meta.property-name.css"],
+            "settings": {
+                "foreground": "#61679A" // Mac blue for CSS properties
+            }
+        },
+        // CSS Property Values
+        {
+            "scope": ["support.constant.property-value.css"],
+            "settings": {
+                "foreground": "#007D00" // Green for CSS values
+            }
+        },
+        // Markdown Headings
+        {
+            "scope": "entity.name.section.markdown",
+            "settings": {
+                "foreground": "#0066CC" // Brighter blue for markdown headings
+            }
+        },
+        // Markdown Strong/Emphasis
+        {
+            "scope": "markup.bold.markdown, markup.italic.markdown",
+            "settings": {
+                "foreground": "#000000" // Black for bold/italic markdown
+            }
+        },
+        // JSON Keys
+        {
+            "scope": "support.type.property-name.json",
+            "settings": {
+                "foreground": "#61679A" // Mac blue for JSON keys
+            }
+        }
+    ]
+}

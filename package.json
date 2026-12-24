@@ -1,0 +1,88 @@
+{
+    "name": "retro-computing-themes",
+    "displayName": "Retro Computing Themes",
+    "description": "Retro VS Code colour themes inspired by Windows 95/98/XP, Mac OS 8, the BBC Micro and green-screen terminals.",
+    "version": "1.0.0",
+    "publisher": "hanmade",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/spiderhan/retro-computing-themes.git"
+    },
+    "icon": "icon.png",
+    "engines": {
+        "vscode": "^1.60.0"
+    },
+    "categories": [
+        "Themes"
+    ],
+    "scripts": {
+        "new-theme": "node scripts/new-theme.js",
+        "prebuild": "node scripts/sync-themes.js",
+        "build": "vsce package -o ../retro-computing-themes.vsix",
+        "install-theme": "code --install-extension ../retro-computing-themes.vsix --force",
+        "release": "npm version patch --no-git-tag-version && npm run build && npm run install-theme"
+    },
+    "devDependencies": {
+        "@vscode/vsce": "^3.2.0"
+    },
+    "contributes": {
+        "themes": [
+            {
+                "label": "Windows 95 Classic",
+                "uiTheme": "vs",
+                "path": "./themes/Windows95-Color-Theme.json"
+            },
+            {
+                "label": "Windows 95 Normal",
+                "uiTheme": "vs",
+                "path": "./themes/Windows95-Normal-Theme.json"
+            },
+            {
+                "label": "Windows 95 Dark",
+                "uiTheme": "vs-dark",
+                "path": "./themes/Windows95-Dark-Theme.json"
+            },
+            {
+                "label": "Windows 95 Dark Normal",
+                "uiTheme": "vs-dark",
+                "path": "./themes/Windows95-Dark-Normal-Theme.json"
+            },
+            {
+                "label": "Windows 98",
+                "uiTheme": "vs",
+                "path": "./themes/Windows98-Theme.json"
+            },
+            {
+                "label": "Windows 98 Dark",
+                "uiTheme": "vs-dark",
+                "path": "./themes/Windows98-Dark-Theme.json"
+            },
+            {
+                "label": "Windows XP",
+                "uiTheme": "vs",
+                "path": "./themes/WindowsXP-Color-Theme.json"
+            },
+            {
+                "label": "Mac OS 8",
+                "uiTheme": "vs",
+                "path": "./themes/MacOS8-Color-Theme.json"
+            },
+            {
+                "label": "Terminal",
+                "uiTheme": "vs-dark",
+                "path": "./themes/Terminal-Color-Theme.json"
+            },
+            {
+                "label": "Terminal Inverse",
+                "uiTheme": "vs-dark",
+                "path": "./themes/Terminal-Color-Inverse-Theme.json"
+            },
+            {
+                "label": "BBC Micro",
+                "uiTheme": "vs-dark",
+                "path": "./themes/BBC-Micro-Color-Theme.json"
+            }
+        ]
+    }
+}

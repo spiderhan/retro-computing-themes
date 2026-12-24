@@ -1,0 +1,296 @@
+{
+    // This theme is inspired by the limited yet vibrant color palette of the BBC Micro,
+    // aiming for a classic CRT display feel with stark contrasts.
+
+    "$schema": "vscode://schemas/color-theme", // VS Code schema for theme validation.
+    "name": "BBC Micro Classic Inverse", // Display name of the theme.
+
+    "colors": {
+        // --- General Workbench Colors ---
+        // Primarily black backgrounds with strong primary/secondary colors for text.
+
+        "editor.background": "#00b300", // Inverse: Bright green background
+        "editor.foreground": "#000000", // Inverse: Black text
+        "editorWidget.foreground": "#000000", // Widget text (black)
+        "editorWidget.background": "#00FF00", // Widget background (green)
+
+        "widget.border": "#009400",
+
+        "sideBar.background": "#00FF00",
+        "sideBar.foreground": "#000000",
+        "sideBar.border": "#009400",
+        "sideBarSectionHeader.background": "#00FF00",
+        "sideBarSectionHeader.foreground": "#73ff00", // Section headers text (cyan)
+
+        "statusBar.background": "#009400",
+        "statusBar.foreground": "#0000FF", // Status bar text (red for attention)
+        "statusBar.noFolderBackground": "#00FF00",
+        "statusBar.debuggingBackground": "#FFFF00", // Debugging status bar (blue)
+        "statusBar.debuggingForeground": "#000000", // Debugging text (white)
+
+        "activityBar.background": "#00FF00",
+        "activityBar.foreground": "#000000", // Activity bar icons (green)
+        "activityBar.border": "#009400",
+        "activityBarBadge.background": "#000000", // Badge background (magenta)
+        "activityBarBadge.foreground": "#000000", // Badge foreground
+
+        "panel.background": "#00ff00",
+        "panel.border": "#000000",
+        "panelTitle.activeBorder": "#000000", // Active panel title border (yellow)
+        "panelTitle.activeForeground": "#000000", // Active panel title text
+        "panelTitle.inactiveForeground": "#113b00", // Inactive panel title text
+
+        "titleBar.activeBackground": "#00FF00",
+        "titleBar.activeForeground": "#000000", // Active title bar text (green)
+        "titleBar.inactiveBackground": "#00FF00",
+        "titleBar.inactiveForeground": "#2c6300", // Inactive title bar text (darker green)
+
+        "menu.background": "#00a100",
+        "menu.foreground": "#000000",
+        "menu.selectionBackground": "#FFFF00",
+        "menu.selectionForeground": "#000000", // Selected menu item foreground
+        "menu.separatorBackground": "#00c71b", // Menu separator (dark green)
+        "menu.border": "#005a00", // Menu border (dark green)
+        
+
+        // --- Buttons and Inputs ---
+        "button.background": "#FFFF00",
+        "button.foreground": "#000000",
+        "button.hoverBackground": "#CCCC00", // Button hover background (slightly darker blue)
+        "input.background": "#00FF00",
+        "input.foreground": "#000000",
+        "input.border": "#73ff00", // Input field border (dark green)
+        "input.placeholderForeground": "#800080", // Placeholder text (very dark green)
+
+        // --- Lists and Trees (e.g., Explorer, Settings) ---
+        "list.activeSelectionBackground": "#FFFF00",
+        "list.activeSelectionForeground": "#000000",
+        "list.inactiveSelectionBackground": "#CCCC00",
+        "list.inactiveSelectionForeground": "#000000",
+        "list.hoverBackground": "#CCFFCC", // Hovered item background (very dark blue)
+        "list.focusBackground": "#FFFF00",
+        "list.focusForeground": "#000000", // Focused item text
+
+        // --- Scrollbars ---
+        "scrollbar.shadow": "#00FF00",
+        "scrollbarSlider.background": "#73ff00",
+        "scrollbarSlider.hoverBackground": "#ffffff",
+        "scrollbarSlider.activeBackground": "#FF0000", // Slider active (medium green)
+
+        // --- Tabs (Opaque hex values for solid appearance) ---
+        "editorGroupHeader.tabsBackground": "#00FF00",
+        "tab.activeBackground": "#00FF00",
+        "tab.activeForeground": "#000000", // Active tab text (bright green)
+        "tab.inactiveBackground": "#00FF00",
+        "tab.inactiveForeground": "#005004", // Inactive tab text (darker green)
+        "tab.hoverBackground": "#CCFFCC", // Hovered tab background
+        "tab.border": "#000000",
+        "tab.activeBorderTop": "#000000", // Active tab top border
+
+        // Special handling for dirty files (unsaved changes)
+        "tab.unfocusedActiveForeground": "#000000",
+        "tab.unfocusedInactiveForeground": "#b0ff98",
+        "tab.lastPinnedBorder": "#009400",
+        "tab.activeModifiedBorder": "#0000FF", // Modified tab border (red for warning)
+        "tab.inactiveModifiedBorder": "#0000FF",
+
+        // Editor specific colors
+        "editorLineNumber.foreground": "#faf600", // Line numbers (dark green)
+        "editorLineNumber.activeForeground": "#000000", // Active line number
+        "editorCursor.foreground": "#000000", // Cursor color
+
+        "editor.selectionBackground": "#07550050", // Selection background (blue)
+        "editor.selectionHighlightBackground": "#CCCC0080", // Secondary selection highlight
+        "editor.wordHighlightBackground": "#CCCCFF80", // Word highlight
+
+        "editor.findMatchBackground": "#0000FF", // Find match background (yellow)
+        "editor.findMatchHighlightBackground": "#00000080", // Find match highlight (white)
+        "editor.findRangeHighlightBackground": "#CCCCFF80", // Find range highlight
+
+        "editor.hoverHighlightBackground": "#CCFFCC80", // Hover highlight
+
+        "editorLink.activeForeground": "#0059ff", // Active link (cyan)
+        "editorWhitespace.foreground": "#FFCCFF", // Whitespace characters
+
+        "editorIndentGuide.background1": "#FFCCFF", // Indent guide
+        "editorIndentGuide.activeBackground1": "#FF00FF", // Active indent guide
+
+        "editorRuler.foreground": "#FFCCFF", // Ruler
+
+        "editorBracketMatch.background": "#0000FF", // Matching bracket background (magenta)
+        "editorBracketMatch.border": "#000000", // Matching bracket border
+
+        "editorOverviewRuler.errorForeground": "#00FFFF", // Error indicator (red)
+        "editorOverviewRuler.warningForeground": "#0000FF", // Warning indicator (yellow)
+        "editorOverviewRuler.infoForeground": "#FF0000", // Info indicator (cyan)
+
+        "editorError.foreground": "#00FFFF", // Errors in editor
+        "editorWarning.foreground": "#0000FF", // Warnings in editor
+        "editorInfo.foreground": "#000000", // Info in editor
+
+        // --- Token Colors (Syntax Highlighting) ---
+        // Using the BBC Micro's limited primary color palette for code elements.
+        "textLink.foreground": "#3cff00", // Links in text
+        "textCodeBlock.background": "#00FF00", // Code blocks in text (black)
+
+        // --- Terminal Colors (Inverse) ---
+        "terminal.background": "#000000", // Inverse: Black background
+        "terminal.foreground": "#00FF00", // Inverse: Bright green text
+        "terminal.ansiBlack": "#000000",
+        "terminal.ansiRed": "#FF00FF",
+        "terminal.ansiGreen": "#00FFFF",
+        "terminal.ansiYellow": "#FFFF00",
+        "terminal.ansiBlue": "#0000FF",
+        "terminal.ansiMagenta": "#00FF00",
+        "terminal.ansiCyan": "#FF0000",
+        "terminal.ansiWhite": "#FFFFFF",
+        "terminal.ansiBrightBlack": "#009400",
+        "terminal.ansiBrightRed": "#FF00FF",
+        "terminal.ansiBrightGreen": "#00FFFF",
+        "terminal.ansiBrightYellow": "#FFFF00",
+        "terminal.ansiBrightBlue": "#0000FF",
+        "terminal.ansiBrightMagenta": "#00FF00",
+        "terminal.ansiBrightCyan": "#FF0000",
+        "terminal.ansiBrightWhite": "#FFFFFF"
+    },
+    "tokenColors": [
+        // --- Editor Token Colors (Syntax Highlighting) ---
+        // Using direct color names to reflect the limited palette, ensuring high contrast.
+
+        {
+            "scope": ["source"],
+            "settings": {
+                "foreground": "#000000" // Inverse: Black code text
+            }
+        },
+        {
+            "scope": [
+                "keyword", // e.g., function, const, if
+                "storage",
+                "storage.type",
+                "storage.modifier",
+                "keyword.control.flow"
+            ],
+            "settings": {
+                "foreground": "#003805" // Inverse: Red for keywords
+            }
+        },
+        {
+            "scope": [
+                "string",
+                "string.quoted",
+                "string.quoted.double",
+                "string.quoted.single",
+                "string.template"
+            ],
+            "settings": {
+                "foreground": "#003800" // Inverse: Green for strings
+            }
+        },
+        {
+            "scope": ["constant.numeric", "constant.language"], // Numbers, true, false, null, undefined
+            "settings": {
+                "foreground": "#0000AD" // Inverse: Blue for numbers and booleans
+            }
+        },
+        {
+            "scope": ["comment", "comment.line", "comment.block"],
+            "settings": {
+                "foreground": "#2B3300" // Inverse: Magenta for comments
+            }
+        },
+        {
+            "scope": ["variable", "entity.name.variable", "support.variable"],
+            "settings": {
+                "foreground": "#000000" // Inverse: Black for general variables
+            }
+        },
+        {
+            "scope": [
+                "entity.name.function",
+                "support.function",
+                "meta.function-call",
+                "entity.name.method"
+            ],
+            "settings": {
+                "foreground": "#003333" // Inverse: Cyan for function names
+            }
+        },
+        {
+            "scope": [
+                "entity.name.type",
+                "entity.other.inherited-class",
+                "entity.name.class"
+            ],
+            "settings": {
+                "foreground": "#333300" // Inverse: Yellow for class/type names
+            }
+        },
+        {
+            "scope": ["keyword.operator"],
+            "settings": {
+                "foreground": "#000000" // Inverse: Black for operators
+            }
+        },
+        {
+            "scope": [
+                "punctuation.accessor",
+                "punctuation.separator",
+                "punctuation.terminator",
+                "punctuation.definition",
+                "punctuation.section"
+            ],
+            "settings": {
+                "foreground": "#000000" // Inverse: Black for punctuation
+            }
+        },
+        {
+            "scope": ["entity.name.tag"], // HTML/XML tags
+            "settings": {
+                "foreground": "#023800" // Inverse: Red for tags
+            }
+        },
+        {
+            "scope": ["entity.other.attribute-name"], // HTML/XML attribute names
+            "settings": {
+                "foreground": "#303300" // Inverse: Blue for attribute names
+            }
+        },
+        {
+            "scope": ["support.type.property-name.css", "meta.property-name.css"], // CSS properties
+            "settings": {
+                "foreground": "#1B3800" // Inverse: Magenta for CSS properties
+            }
+        },
+        {
+            "scope": ["support.constant.property-value.css"], // CSS property values
+            "settings": {
+                "foreground": "#003800" // Inverse: Green for CSS values
+            }
+        },
+        {
+            "scope": "entity.name.section.markdown", // Markdown headings
+            "settings": {
+                "foreground": "#2E2E2E" // Inverse: Red for markdown headings
+            }
+        },
+        {
+            "scope": "markup.bold.markdown, markup.italic.markdown", // Markdown bold/italic
+            "settings": {
+                "foreground": "#0000AD" // Inverse: Blue for bold/italic markdown
+            }
+        },
+        {
+            "scope": "support.type.property-name.json", // JSON keys
+            "settings": {
+                "foreground": "#091800" // Inverse: Magenta for JSON keys
+            }
+        },
+        {
+            "scope": "meta.jsx.children", // JSX content (between tags)
+            "settings": {
+                "foreground": "#000000" // Inverse: Black
+            }
+        },
+    ]
+}

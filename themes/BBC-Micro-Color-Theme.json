@@ -1,0 +1,319 @@
+{
+    // This theme is inspired by the limited yet vibrant color palette of the BBC Micro,
+    // aiming for a classic CRT display feel with stark contrasts.
+
+    "$schema": "vscode://schemas/color-theme", // VS Code schema for theme validation.
+    "name": "BBC Micro Classic", // Display name of the theme.
+
+    "colors": {
+        // --- General Workbench Colors ---
+        // Primarily black backgrounds with strong primary/secondary colors for text.
+
+        "editor.background": "#000000", // Black screen, like an old CRT monitor
+        "editor.foreground": "#00FF00", // Default editor text to bright green (more colorful than white)
+
+        "widget.background": "#000000", // Pop-up widgets background
+        "widget.foreground": "#00FF00", // Pop-up widgets text (green for emphasis)
+        "widget.border": "#808080",    // Grey border (common limited palette grey)
+
+        "sideBar.background": "#000000", // Sidebar background
+        "sideBar.foreground": "#FFFF00", // Sidebar text (yellow)
+        "sideBar.border": "#808080", // Sidebar border
+        "sideBarSectionHeader.background": "#000000", // Section headers background
+        "sideBarSectionHeader.foreground": "#00FFFF", // Section headers text (cyan)
+
+        "statusBar.background": "#000000", // Status bar background
+        "statusBar.foreground": "#FF0000", // Status bar text (red for attention)
+        "statusBar.noFolderBackground": "#000000",
+        "statusBar.debuggingBackground": "#0000FF", // Debugging status bar (blue)
+        "statusBar.debuggingForeground": "#FFFFFF", // Debugging text (white)
+
+        "activityBar.background": "#000000", // Activity bar background
+        "activityBar.foreground": "#00FF00", // Activity bar icons (green)
+        "activityBar.border": "#808080", // Activity bar border
+        "activityBarBadge.background": "#FF00FF", // Badge background (magenta)
+        "activityBarBadge.foreground": "#FFFFFF", // Badge foreground
+
+        "panel.background": "#000000", // Panels background (terminal, output)
+        "panel.border": "#808080", // Panels border
+        "panelTitle.activeBorder": "#FFFF00", // Active panel title border (yellow)
+        "panelTitle.activeForeground": "#FFFF00", // Active panel title text
+        "panelTitle.inactiveForeground": "#808080", // Inactive panel title text
+
+        "titleBar.activeBackground": "#000000", // Active title bar background
+        "titleBar.activeForeground": "#00FF00", // Active title bar text (green)
+        "titleBar.inactiveBackground": "#000000", // Inactive title bar background
+        "titleBar.inactiveForeground": "#008000", // Inactive title bar text (darker green)
+
+        "menu.background": "#000000", // Menu background
+        "menu.foreground": "#FFFFFF", // Menu item foreground
+        "menu.selectionBackground": "#0000FF", // Selected menu item background (blue)
+        "menu.selectionForeground": "#FFFFFF", // Selected menu item foreground
+
+        // --- Buttons and Inputs ---
+        "button.background": "#0000FF", // Button background (blue)
+        "button.foreground": "#FFFFFF", // Button text (white)
+        "button.hoverBackground": "#0000CC", // Button hover background (slightly darker blue)
+        "input.background": "#000000", // Input field background
+        "input.foreground": "#00FF00", // Input field text (green)
+        "input.border": "#008000", // Input field border (dark green)
+        "input.placeholderForeground": "#004000", // Placeholder text (very dark green)
+
+        // --- Lists and Trees (e.g., Explorer, Settings) ---
+        "list.activeSelectionBackground": "#0000FF", // Selected item in lists (blue)
+        "list.activeSelectionForeground": "#FFFFFF", // Selected item text (white)
+        "list.inactiveSelectionBackground": "#000080", // Inactive selection (darker blue)
+        "list.inactiveSelectionForeground": "#FFFFFF", // Inactive selection text
+        "list.hoverBackground": "#000033", // Hovered item background (very dark blue)
+        "list.focusBackground": "#0000FF", // Focused item background (blue)
+        "list.focusForeground": "#FFFFFF", // Focused item text
+
+        // --- Scrollbars ---
+        "scrollbar.shadow": "#000000", // Scrollbar shadow
+        "scrollbarSlider.background": "#008000", // Scrollbar slider (green)
+        "scrollbarSlider.hoverBackground": "#00FF00", // Slider hover (bright green)
+        "scrollbarSlider.activeBackground": "#00CC00", // Slider active (medium green)
+
+        // --- Tabs (Opaque hex values for solid appearance) ---
+        "editorGroupHeader.tabsBackground": "#000000", // Tab bar background
+        "tab.activeBackground": "#000000", // Active tab background
+        "tab.activeForeground": "#00FF00", // Active tab text (bright green)
+        "tab.inactiveBackground": "#000000", // Inactive tab background
+        "tab.inactiveForeground": "#008000", // Inactive tab text (darker green)
+        "tab.hoverBackground": "#000033", // Hovered tab background
+        "tab.border": "#808080", // Tab border
+        "tab.activeBorderTop": "#00FF00", // Active tab top border
+
+        // Special handling for dirty files (unsaved changes)
+        "tab.unfocusedActiveForeground": "#00FF00",
+        "tab.unfocusedInactiveForeground": "#008000",
+        "tab.lastPinnedBorder": "#808080",
+        "tab.activeModifiedBorder": "#FF0000", // Modified tab border (red for warning)
+        "tab.inactiveModifiedBorder": "#FF0000",
+
+        // Editor specific colors
+        "editorLineNumber.foreground": "#006600", // Line numbers (dark green)
+        "editorLineNumber.activeForeground": "#00FF00", // Active line number
+        "editorCursor.foreground": "#00FF00", // Cursor color
+
+        "editor.selectionBackground": "#0000FF", // Selection background (blue)
+        "editor.selectionHighlightBackground": "#00008080", // Secondary selection highlight
+        "editor.wordHighlightBackground": "#00006680", // Word highlight
+
+        "editor.findMatchBackground": "#FFFF00", // Find match background (yellow)
+        "editor.findMatchHighlightBackground": "#FFFFFF80", // Find match highlight (white)
+        "editor.findRangeHighlightBackground": "#00006680", // Find range highlight
+
+        "editor.hoverHighlightBackground": "#00003380", // Hover highlight
+
+        "editorLink.activeForeground": "#00FFFF", // Active link (cyan)
+        "editorWhitespace.foreground": "#003300", // Whitespace characters
+
+        "editorIndentGuide.background": "#003300", // Indent guide
+        "editorIndentGuide.activeBackground": "#006600", // Active indent guide
+
+        "editorRuler.foreground": "#003300", // Ruler
+
+        "editorBracketMatch.background": "#FF00FF", // Matching bracket background (magenta)
+        "editorBracketMatch.border": "#FFFFFF", // Matching bracket border
+
+        "editorOverviewRuler.errorForeground": "#FF0000", // Error indicator (red)
+        "editorOverviewRuler.warningForeground": "#FFFF00", // Warning indicator (yellow)
+        "editorOverviewRuler.infoForeground": "#00FFFF", // Info indicator (cyan)
+
+        "editorError.foreground": "#FF0000", // Errors in editor
+        "editorWarning.foreground": "#FFFF00", // Warnings in editor
+        "editorInfo.foreground": "#00FFFF", // Info in editor
+
+        // --- Token Colors (Syntax Highlighting) ---
+        // Using the BBC Micro's limited primary color palette for code elements.
+        "textLink.foreground": "#00FFFF", // Links in text
+        "textCodeBlock.background": "#000000", // Code blocks in text (black)
+
+        "terminal.background": "#000000", // Terminal background
+        "terminal.foreground": "#00FF00", // Terminal text
+        "terminal.ansiBlack": "#000000",
+        "terminal.ansiRed": "#FF0000",
+        "terminal.ansiGreen": "#00FF00",
+        "terminal.ansiYellow": "#FFFF00",
+        "terminal.ansiBlue": "#0000FF",
+        "terminal.ansiMagenta": "#FF00FF",
+        "terminal.ansiCyan": "#00FFFF",
+        "terminal.ansiWhite": "#FFFFFF",
+        "terminal.ansiBrightBlack": "#808080",
+        "terminal.ansiBrightRed": "#FF0000",
+        "terminal.ansiBrightGreen": "#00FF00",
+        "terminal.ansiBrightYellow": "#FFFF00",
+        "terminal.ansiBrightBlue": "#0000FF",
+        "terminal.ansiBrightMagenta": "#FF00FF",
+        "terminal.ansiBrightCyan": "#00FFFF",
+        "terminal.ansiBrightWhite": "#FFFFFF"
+    },
+    "tokenColors": [
+        // --- Editor Token Colors (Syntax Highlighting) ---
+        // Using direct color names to reflect the limited palette, ensuring high contrast.
+
+        {
+            "scope": ["source"],
+            "settings": {
+                "foreground": "#00FF00" // Default code text: Bright Green
+            }
+        },
+        {
+            "scope": [
+                "keyword", // e.g., function, const, if
+                "storage",
+                "storage.type",
+                "storage.modifier",
+                "keyword.control.flow"
+            ],
+            "settings": {
+                "foreground": "#00FFFF" // Cyan for keywords
+            }
+        },
+        {
+            "scope": [
+                "string",
+                "string.quoted",
+                "string.quoted.double",
+                "string.quoted.single",
+                "string.template"
+            ],
+            "settings": {
+                "foreground": "#FF00FF" // Magenta for strings
+            }
+        },
+        {
+            "scope": ["constant.numeric", "constant.language"], // Numbers, true, false, null, undefined
+            "settings": {
+                "foreground": "#FFFF00" // Yellow for numbers and booleans
+            }
+        },
+        {
+            "scope": ["comment", "comment.line", "comment.block"],
+            "settings": {
+                "foreground": "#148A14" // Darker green for comments (subtle)
+            }
+        },
+        {
+            "scope": ["variable", "entity.name.variable", "support.variable"],
+            "settings": {
+                "foreground": "#FFFFFF" // White for general variables
+            }
+        },
+        {
+            "scope": [
+                "entity.name.function",
+                "support.function",
+                "entity.name.method"
+            ],
+            "settings": {
+                "foreground": "#FF0000" // Red for function names
+            }
+        },
+        {
+            "scope": [
+                "meta.function-call"
+            ],
+            "settings": {
+                "foreground": "#00FF00" // Green for function calls
+            
+        }
+        },
+        {
+            "scope": [
+                "entity.name.type",
+                "entity.other.inherited-class",
+                "entity.name.class"
+            ],
+            "settings": {
+                "foreground": "#6161FF" // Blue for class/type names
+            }
+        },
+        {
+            "scope": ["keyword.operator"],
+            "settings": {
+                "foreground": "#FFFFFF" // White for operators
+            }
+        },
+        {
+            "scope": "punctuation.accessor",
+            "settings": {
+                "foreground": "#FFFFFF" // White for accessor
+            }
+        },
+        {
+            "scope": "punctuation.separator",
+            "settings": {
+                "foreground": "#FF00FF" // Magenta for separator
+            }
+        },
+        {
+            "scope": "punctuation.terminator",
+            "settings": {
+                "foreground": "#FFFF00" // Yellow for terminator
+            }
+        },
+        {
+            "scope": "punctuation.definition",
+            "settings": {
+                "foreground": "#00FFFF" // Cyan for definition
+            }
+        },
+        {
+            "scope": "punctuation.section",
+            "settings": {
+                "foreground": "#00FF00" // Green for section
+            }
+        },
+        // ...existing code...,
+        {
+            "scope": ["entity.name.tag"], // HTML/XML tags
+            "settings": {
+                "foreground": "#00FFFF" // Cyan for tags
+            }
+        },
+        {
+            "scope": ["entity.other.attribute-name"], // HTML/XML attribute names
+            "settings": {
+                "foreground": "#FFFF00" // Yellow for attribute names
+            }
+        },
+        {
+            "scope": ["support.type.property-name.css", "meta.property-name.css"], // CSS properties
+            "settings": {
+                "foreground": "#00FF00" // Green for CSS properties
+            }
+        },
+        {
+            "scope": ["support.constant.property-value.css"], // CSS property values
+            "settings": {
+                "foreground": "#FF00FF" // Magenta for CSS values
+            }
+        },
+        {
+            "scope": "entity.name.section.markdown", // Markdown headings
+            "settings": {
+                "foreground": "#00FFFF" // Cyan for markdown headings
+            }
+        },
+        {
+            "scope": "markup.bold.markdown, markup.italic.markdown", // Markdown bold/italic
+            "settings": {
+                "foreground": "#FFFF00" // Yellow for bold/italic markdown
+            }
+        },
+        {
+            "scope": "support.type.property-name.json", // JSON keys
+            "settings": {
+                "foreground": "#00FF00" // Green for JSON keys
+            }
+        },
+        {
+            "scope": "meta.jsx.children", // JSX content (between tags)
+            "settings": {
+                "foreground": "#FFFFFF" // White
+            }
+        }
+    ]
+}

@@ -1,0 +1,174 @@
+// This file is designed to test VS Code themes, specifically their 'colors' and 'tokenColors' properties.
+// It includes a wide range of syntax elements to ensure comprehensive theme coverage.
+
+// 1. Comments
+// This is a single-line comment.
+/* This is a
+ * multi-line
+ * comment.
+ */
+/**
+ * JSDoc-style block comment with various tags.
+ * @param {string} name - The name of the user.
+ * @returns {string} A greeting message.
+ */
+
+// 2. Strings
+const singleQuoteString = 'Hello, World!';
+const doubleQuoteString = "Welcome to VS Code!";
+const templateLiteral = `This is a template literal with a variable: ${singleQuoteString}.`;
+const escapedString = "This string has an \"escaped\" quote.";
+const multiLineString = `
+  This is a
+  multi-line
+  string.
+`;
+
+// 3. Numbers
+const integerNumber = 12345;
+const floatNumber = 3.14159;
+const hexadecimalNumber = 0xFF;
+const octalNumber = 0o777;
+const binaryNumber = 0b1010;
+const scientificNotation = 6.022e23;
+
+// 4. Booleans
+const isTrue = true;
+const isFalse = false;
+
+// 5. Keywords and Control Flow
+function greet(name, age) { // 'function' keyword
+  if (age > 18) { // 'if' keyword
+    return `Hello, ${name}! You are an adult.`; // 'return' keyword
+  } else if (age === 18) { // 'else if' keywords, '===' operator
+    return `Hello, ${name}! You just turned 18.`;
+  } else { // 'else' keyword
+    return `Hi, ${name}! You are a minor.`;
+  }
+}
+
+for (let i = 0; i < 5; i++) { // 'for', 'let' keywords
+  console.log(`Loop iteration: ${i}`); // 'console.log' is a function call
+}
+
+while (isTrue) { // 'while' keyword
+  // break; // 'break' keyword (commented out to avoid infinite loop)
+  break; // Actual break for testing purposes
+}
+
+class MyClass { // 'class' keyword
+  constructor(value) { // 'constructor' keyword
+    this.value = value; // 'this' keyword
+  }
+
+  static staticMethod() { // 'static' keyword
+    return "This is a static method.";
+  }
+
+  instanceMethod() {
+    const nullableVar = null; // 'null' keyword
+    let undefinedVar = undefined; // 'undefined' keyword
+    return `Instance value: ${this.value}, null: ${nullableVar}, undefined: ${undefinedVar}`;
+  }
+}
+
+// 6. Variables and Identifiers
+const PI = floatNumber; // Constant variable
+let mutableVariable = "mutable"; // Mutable variable
+var oldSchoolVar = 100; // Old school variable declaration
+
+// 7. Function Calls and Methods
+greet("Alice", 25);
+MyClass.staticMethod();
+const myInstance = new MyClass("Test Value"); // 'new' keyword
+myInstance.instanceMethod();
+
+// 8. Operators and Punctuation
+const sum = 10 + 20; // '+' operator
+const difference = 30 - 15; // '-' operator
+const product = 5 * 8; // '*' operator
+const quotient = 100 / 4; // '/' operator
+const remainder = 10 % 3; // '%' operator
+const exponent = 2 ** 3; // '**' operator
+
+const isEqual = (sum === 30); // '===' operator
+const isNotEqual = (difference !== 10); // '!==' operator
+const greaterThan = (product > 30); // '>' operator
+const lessThan = (quotient < 50); // '<' operator
+const logicalAnd = (isEqual && greaterThan); // '&&' operator
+const logicalOr = (isNotEqual || lessThan); // '||' operator
+const notTrue = !isTrue; // '!' operator
+
+const arrayExample = [1, 2, 3, 4, 5]; // Array literal, commas
+const objectExample = { // Object literal, colons, commas
+  key1: "value1",
+  key2: 123,
+  nested: {
+    property: true
+  }
+};
+
+// 9. ES6+ Features (for more diverse token scopes)
+const arrowFunction = (a, b) => a + b; // Arrow function
+const { key1, nested } = objectExample; // Object destructuring
+const [first, second] = arrayExample; // Array destructuring
+const spreadArray = [...arrayExample, 6, 7]; // Spread operator
+const restParams = (a, ...rest) => rest; // Rest parameter
+
+// 10. Type Annotations (if using TypeScript or JSDoc-style comments that get parsed)
+/** @type {string} */
+let typedVariable = "This is typed via JSDoc.";
+
+// 11. HTML-like syntax (JSX/TSX for React components) - often highlighted specifically
+const reactComponent = `
+  <div className="container">
+    <h1 id="mainTitle">Hello React!</h1>
+    <p style={{ color: 'red' }}>This is a paragraph.</p>
+    <img src="image.png" alt="Example Image" />
+  </div>
+`; // This is a string, but if you have a .jsx or .tsx file, it would be actual JSX.
+
+// 12. CSS-like syntax (for styled components or similar) - often highlighted specifically
+const styledComponentCSS = `
+  .button {
+    background-color: green;
+    color: white;
+    padding: 10px 20px;
+    border: 1px solid #00FF00;
+    font-family: 'Monospace', monospace;
+  }
+  @media (max-width: 600px) {
+    .button {
+      padding: 5px 10px;
+    }
+  }
+`; // This is a string, but if using libraries like styled-components, it's parsed as CSS.
+
+// 13. Errors and Warnings (Visual cues for theme testing)
+// This is an intentional syntax error for visual testing (e.g., missing semicolon)
+// const badSyntax = "missing semicolon"
+
+// This is a placeholder for a warning or info line
+// console.warn("This is a warning message.");
+// console.info("This is an info message.");
+
+// A class with a method using 'super'
+class ChildClass extends MyClass {
+  constructor(value, extra) {
+    super(value); // 'super' keyword
+    this.extra = extra;
+  }
+
+  childMethod() {
+    return `Child value: ${this.value}, extra: ${this.extra}`;
+  }
+}
+
+// Imports and Exports
+import { someFunction } from './anotherFile'; // 'import' keyword
+export const exportedVariable = "exported"; // 'export' keyword
+
+// Special constant values
+const negativeNumber = -5;
+const zero = 0;
+const fractionalNumber = .5;
