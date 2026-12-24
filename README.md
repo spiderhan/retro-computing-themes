@@ -6,6 +6,15 @@ and DOS and green-screen terminals.
 
 ## Install
 
+1. Download [retro-computing-themes.vsix](https://github.com/spiderhan/retro-computing-themes/releases/latest/download/retro-computing-themes.vsix)
+   from the [latest release](https://github.com/spiderhan/retro-computing-themes/releases/latest).
+2. In VS Code's Extensions panel, click **...** > **Install from VSIX** and choose the file you downloaded.
+3. Reload VS Code (Ctrl+Shift+P > "Reload Window", or Cmd+Shift+P on a Mac).
+
+To update, do the same with the newer file.
+
+### Build it yourself
+
 You need [Node.js](https://nodejs.org) 22 or newer, and VS Code.
 
 1. Download this project (green **Code** button on GitHub > **Download ZIP**, then unzip it) or clone it.
@@ -17,11 +26,10 @@ You need [Node.js](https://nodejs.org) 22 or newer, and VS Code.
    npm run install-theme
    ```
 
-3. Reload VS Code (Ctrl+Shift+P > "Reload Window", or Cmd+Shift+P on a Mac).
+3. Reload VS Code.
 
-If the last command says `code` can't be found, install the file by hand instead: in VS Code's
-Extensions panel, click **...** > **Install from VSIX** and choose `retro-computing-themes.vsix`,
-which is in the folder that contains the project folder.
+If the last command says `code` can't be found, use **Install from VSIX** as above. The file is
+`retro-computing-themes.vsix`, in the folder that contains the project folder.
 
 ## Pick a theme
 
