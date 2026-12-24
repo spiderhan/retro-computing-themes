@@ -1,3 +1,5 @@
+Copyright (c) 2026 Gary Hammock (https://ghammock.dev)
+Copyright 2011-2021 The 3270font Project Authors (https://github.com/rbanffy/3270font)
 Copyright 2021 The Sixtyfour Project Authors (https://github.com/jenskutilek/homecomputer-fonts)
 Copyright 2021 The Workbench Project Authors (https://github.com/jenskutilek/homecomputer-fonts)
 Copyright 2011, The VT323 Project Authors (peter.hull@oikoi.com)
