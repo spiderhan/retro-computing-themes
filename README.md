@@ -1,7 +1,8 @@
 # Retro Computing Themes
 
-VS Code colour themes inspired by classic computers: Windows 95, 98 and XP, Mac OS 8,
-the BBC Micro and green-screen terminals.
+47 VS Code colour themes inspired by classic computers: home computers such as the
+Commodore 64, ZX Spectrum and BBC Micro, desktops such as the Amiga, NeXTSTEP, Windows 95 and Mac OS,
+and DOS and green-screen terminals.
 
 ## Install
 
@@ -27,14 +28,32 @@ which is in the folder that contains the project folder.
 Press **Ctrl+K Ctrl+T** (**Cmd+K Cmd+T** on a Mac) and choose one.
 They are grouped here the way VS Code lists them:
 
-| Under "light"      | Under "dark"           |
-|--------------------|------------------------|
-| Windows 95 Classic | Windows 95 Dark        |
-| Windows 95 Normal  | Windows 95 Dark Normal |
-| Windows 98         | Windows 98 Dark        |
-| Windows XP         | Terminal               |
-| Mac OS 8           | Terminal Inverse       |
-|                    | BBC Micro              |
+| Under "light"       | Under "dark"           |
+|---------------------|------------------------|
+| Amiga Workbench 3.1 | Amber Terminal         |
+| Atari ST            | Amiga Workbench 1.3    |
+| BeOS                | Amstrad CPC 464        |
+| Commodore VIC-20    | Apple II               |
+| Dragon 32           | Atari 800              |
+| Hot Dog Stand       | BBC Micro              |
+| Mac OS 8            | CGA                    |
+| Mac OS X Aqua       | Commodore 128          |
+| Macintosh 1984      | Commodore 64           |
+| NeXTSTEP            | Commodore PET 2001     |
+| OS/2 Warp           | IBM Mainframe 3279     |
+| Plan 9              | MS-DOS                 |
+| RISC OS             | MSX                    |
+| SGI IRIX            | Norton Commander       |
+| Sun OpenWindows     | Sinclair QL            |
+| TI-99/4A            | Teletext               |
+| Unix CDE            | Terminal               |
+| Windows 2000        | Terminal Inverse       |
+| Windows 3.1         | Turbo Pascal           |
+| Windows 95 Classic  | Windows 95 Dark        |
+| Windows 95 Normal   | Windows 95 Dark Normal |
+| Windows 98          | Windows 98 Dark        |
+| Windows XP          | ZX Spectrum Black      |
+| ZX Spectrum         |                        |
 
 ## What's where
 
