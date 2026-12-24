@@ -16,3 +16,6 @@ All of these are free to share. To install one, open its file and choose **Insta
 | `Atarist.ttf` | [Atarist](https://github.com/ntwk/atarist-font), the Atari ST's high resolution font. Converted from its original pixel format | ntwk | [BSD](Atarist-BSD.txt) |
 | `AppleIIReimagined.otf` | [Apple II Re-imagined](https://github.com/ghammock/Apple_II_Reimagined), after the Apple II | Gary Hammock | [Open Font License](OFL.txt) |
 | `IBM3270.ttf` | [IBM 3270](https://github.com/rbanffy/3270font), after IBM's 3270 terminals. Built from its source file | Ricardo Banffy and others | [Open Font License](OFL.txt) and [BSD](IBM3270-BSD.txt) |
+
+The [ZX Spectrum and MSX fonts](https://github.com/Pixel-Matter/polyglot-8bit-fonts) aren't included, because their
+licence (GPL) is stricter than this project's. The font command links to them instead.
